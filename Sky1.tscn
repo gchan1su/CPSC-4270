@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://b34ipx8gck3bx"]
+
+[ext_resource type="Texture2D" uid="uid://tyj20cvg6vgk" path="res://skyImage.png" id="1_jstkl"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_npa5e"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rt0vi"]
+albedo_texture = ExtResource("1_jstkl")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" unique_id=307163581]
+mesh = SubResource("PlaneMesh_npa5e")
+surface_material_override/0 = SubResource("StandardMaterial3D_rt0vi")

@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://b7nohogtsp8dn"]
+
+[ext_resource type="Texture2D" uid="uid://bjslxvuw6wvky" path="res://Wall1.png" id="1_cxl8y"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_nxuc7"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0qy7f"]
+albedo_texture = ExtResource("1_cxl8y")
+
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_cxl8y"]
+
+[node name="MeshInstance3D2" type="MeshInstance3D" unique_id=1609454536]
+transform = Transform3D(0.99999046, 0.0016520778, 0.0040381113, 0.0040055, 0.019293677, -0.99980575, -0.0017296383, 0.9998126, 0.01928687, 0, 0, 0)
+mesh = SubResource("PlaneMesh_nxuc7")
+surface_material_override/0 = SubResource("StandardMaterial3D_0qy7f")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1501654449]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=302366900]
+transform = Transform3D(0.1, -1.3969839e-10, 5.3732946e-10, 1.3969839e-10, 0.1, -7.506406e-19, -5.3732946e-10, 1.5012812e-18, 0.1, -6.292491e-14, 3.637296e-11, 7.016524e-13)
+shape = SubResource("WorldBoundaryShape3D_cxl8y")

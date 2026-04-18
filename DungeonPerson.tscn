@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://c52st5qtd2sq0"]
+
+[ext_resource type="Script" uid="uid://b44s2gxayquxe" path="res://dungeon_person_movement.gd" id="1_wmk3w"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5gsb6"]
+
+[node name="CharacterBody3D" type="CharacterBody3D" unique_id=352271573]
+script = ExtResource("1_wmk3w")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=2108704867]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=46259084]
+shape = SubResource("BoxShape3D_5gsb6")

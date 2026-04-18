@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://b4u1o01cw3qlt"]
+
+[ext_resource type="Texture2D" uid="uid://c1xdiw8gnhgnt" path="res://dirtFloor.png" id="1_7m6yv"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_4cvuw"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_j2eoc"]
+albedo_texture = ExtResource("1_7m6yv")
+
+[node name="MeshInstance3D" type="MeshInstance3D" unique_id=1046907060]
+mesh = SubResource("PlaneMesh_4cvuw")
+surface_material_override/0 = SubResource("StandardMaterial3D_j2eoc")
