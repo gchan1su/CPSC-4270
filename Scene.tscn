@@ -7,8 +7,14 @@
 
 [node name="Node3D" type="Node3D" unique_id=1380582455]
 
+[node name="MeshInstance3D" parent="." unique_id=1046907060 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 0)
+
+[node name="MeshInstance3D9" parent="." unique_id=594260124 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 2)
+
 [node name="MeshInstance3D2" parent="." unique_id=1609454536 instance=ExtResource("1_j2eoc")]
-transform = Transform3D(0.99999046, 0.0016520778, 0.0040381113, 0.0040055, 0.019293677, -0.99980575, -0.0017296383, 0.9998126, 0.01928687, 0, 0.966, -1.028)
+transform = Transform3D(0.99999845, 0.0017453285, -8.938805e-09, -8.864113e-09, -4.2803194e-08, -0.99999994, -0.0017453282, 0.9999986, -4.278765e-08, 0, 0.966, -1.028)
 
 [node name="MeshInstance3D3" parent="." unique_id=684624151 instance=ExtResource("1_j2eoc")]
 transform = Transform3D(-1, -8.742278e-08, 3.821371e-15, 0, -4.371139e-08, -1, 8.742278e-08, -1, 4.371139e-08, 0, 0.972, 1.0119733)
@@ -16,7 +22,7 @@ transform = Transform3D(-1, -8.742278e-08, 3.821371e-15, 0, -4.371139e-08, -1, 8
 [node name="CharacterBody3D" parent="." unique_id=352271573 instance=ExtResource("2_66br4")]
 
 [node name="MeshInstance3D6" parent="." unique_id=780364831 instance=ExtResource("1_j2eoc")]
-transform = Transform3D(0.99999046, 0.0016520778, 0.0040381113, 0.0040055, 0.019293677, -0.99980575, -0.0017296383, 0.9998126, 0.01928687, 2, 0.966, -1.028)
+transform = Transform3D(0.99999845, 0.0017453285, -8.938805e-09, -8.864113e-09, -4.2803194e-08, -0.99999994, -0.0017453282, 0.9999986, -4.278765e-08, 2, 0.966, -1.028)
 
 [node name="MeshInstance3D7" parent="." unique_id=834840030 instance=ExtResource("1_j2eoc")]
 transform = Transform3D(-1, -8.742278e-08, 3.821371e-15, 0, -4.371139e-08, -1, 8.742278e-08, -1, 4.371139e-08, 2, 0.972, 1.0119733)
@@ -26,12 +32,6 @@ transform = Transform3D(0.99999046, 0.0016520778, 0.0040381113, 0.0040055, 0.019
 
 [node name="MeshInstance3D11" parent="." unique_id=1704837954 instance=ExtResource("1_j2eoc")]
 transform = Transform3D(-1, -8.742278e-08, 3.821371e-15, 0, -4.371139e-08, -1, 8.742278e-08, -1, 4.371139e-08, 4, 0.972, 1.0119733)
-
-[node name="MeshInstance3D14" parent="." unique_id=1358626811 instance=ExtResource("1_j2eoc")]
-transform = Transform3D(0.99999046, 0.0016520778, 0.0040381113, 0.0040055, 0.019293677, -0.99980575, -0.0017296383, 0.9998126, 0.01928687, 6, 0.966, -1.028)
-
-[node name="MeshInstance3D15" parent="." unique_id=1444458579 instance=ExtResource("1_j2eoc")]
-transform = Transform3D(-1, -8.742278e-08, 3.821371e-15, 0, -4.371139e-08, -1, 8.742278e-08, -1, 4.371139e-08, 6, 0.972, 1.0119733)
 
 [node name="MeshInstance3D4" parent="." unique_id=307163581 instance=ExtResource("2_7mckg")]
 transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 0, 1.9381082, 0)
@@ -63,7 +63,7 @@ transform = Transform3D(-1, -8.742278e-08, 3.821371e-15, 0, -4.371139e-08, -1, 8
 [node name="MeshInstance3D22" parent="." unique_id=1207855921 instance=ExtResource("2_7mckg")]
 transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 8, 1.9381082, 0)
 
-[node name="MeshInstance3D23" parent="." unique_id=1046907060 instance=ExtResource("3_66br4")]
+[node name="MeshInstance3D23" parent="." unique_id=1637769324 instance=ExtResource("3_66br4")]
 transform = Transform3D(0.99999994, 0, 0, 0, 1.0000001, 0, 0, 0, 0.99999994, 8, 0, 0)
 
 [node name="MeshInstance3D76" parent="." unique_id=535696503 instance=ExtResource("3_66br4")]
@@ -108,128 +108,1085 @@ transform = Transform3D(0.99999046, 0.0016520778, 0.0040381113, 0.0040055, 0.019
 [node name="MeshInstance3D33" parent="." unique_id=1313176257 instance=ExtResource("1_j2eoc")]
 transform = Transform3D(-1, -8.742278e-08, 3.821371e-15, 0, -4.371139e-08, -1, 8.742278e-08, -1, 4.371139e-08, 14, 0.972, 1.0119733)
 
+[node name="MeshInstance3D36" parent="." unique_id=1229972764 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-9.934766e-08, -1, -3.821371e-15, 4.371139e-08, -5.2125306e-16, -1, 1, -9.934766e-08, 4.371139e-08, 17, 0.972, 2.0119734)
+
+[node name="MeshInstance3D37" parent="." unique_id=901126943 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-9.934766e-08, -1, -3.821371e-15, 4.371139e-08, -5.2125306e-16, -1, 1, -9.934766e-08, 4.371139e-08, 17, 0.972, 0.011973262)
+
+[node name="MeshInstance3D41" parent="." unique_id=1139393117 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1.3113416e-07, 1, 4.371139e-08, 3.821371e-15, 4.371139e-08, -1, -1, 1.3113416e-07, 1.9106855e-15, -1, 0.972, 0)
+
+[node name="MeshInstance3D38" parent="." unique_id=1861924879 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-9.934766e-08, -1, -3.821371e-15, 4.371139e-08, -5.2125306e-16, -1, 1, -9.934766e-08, 4.371139e-08, 17, 0.972, -1.9880267)
+
+[node name="MeshInstance3D40" parent="." unique_id=1345980853 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1.3113416e-07, 1, 4.371139e-08, 3.821371e-15, 4.371139e-08, -1, -1, 1.3113416e-07, 1.9106855e-15, 15, 0.972, 2.0119734)
+
 [node name="MeshInstance3D34" parent="." unique_id=120259061 instance=ExtResource("2_7mckg")]
 transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 14, 1.9381082, 0)
+
+[node name="MeshInstance3D74" parent="." unique_id=2019547547 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(0.99999046, 0.0016520778, 0.0040381113, 0.0040055, 0.019293677, -0.99980575, -0.0017296383, 0.9998126, 0.01928687, 18, 0.966, -9.028)
+
+[node name="MeshInstance3D75" parent="." unique_id=1011063777 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-1, -8.742278e-08, 3.821371e-15, 0, -4.371139e-08, -1, 8.742278e-08, -1, 4.371139e-08, 18, 0.972, -6.9880266)
+
+[node name="MeshInstance3D80" parent="." unique_id=757159494 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 18, 1.9381082, -8)
+
+[node name="MeshInstance3D42" parent="." unique_id=1702640838 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 14, 1.9381082, 0)
+
+[node name="MeshInstance3D43" parent="." unique_id=1708040268 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 16, 1.9381082, 0)
+
+[node name="MeshInstance3D57" parent="." unique_id=508835678 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, -8)
+
+[node name="MeshInstance3D73" parent="." unique_id=2087705938 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 0, -8)
+
+[node name="MeshInstance3D81" parent="." unique_id=1278738747 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(0.99999046, 0.0016520778, 0.0040381113, 0.0040055, 0.019293677, -0.99980575, -0.0017296383, 0.9998126, 0.01928687, 20, 0.966, -9.028)
+
+[node name="MeshInstance3D82" parent="." unique_id=1701322089 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-1, -8.742278e-08, 3.821371e-15, 0, -4.371139e-08, -1, 8.742278e-08, -1, 4.371139e-08, 20, 0.972, -6.9880266)
+
+[node name="MeshInstance3D83" parent="." unique_id=1494213924 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 20, 1.9381082, -8)
+
+[node name="MeshInstance3D84" parent="." unique_id=143991078 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 0, -8)
+
+[node name="MeshInstance3D85" parent="." unique_id=1696011764 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(0.99999046, 0.0016520778, 0.0040381113, 0.0040055, 0.019293677, -0.99980575, -0.0017296383, 0.9998126, 0.01928687, 22, 0.966, -9.028)
+
+[node name="MeshInstance3D86" parent="." unique_id=1682274588 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-1, -8.742278e-08, 3.821371e-15, 0, -4.371139e-08, -1, 8.742278e-08, -1, 4.371139e-08, 22, 0.972, -6.9880266)
+
+[node name="MeshInstance3D87" parent="." unique_id=643874344 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 22, 1.9381082, -8)
+
+[node name="MeshInstance3D88" parent="." unique_id=414358218 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, 0, -8)
+
+[node name="MeshInstance3D89" parent="." unique_id=720585287 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(0.99999046, 0.0016520778, 0.0040381113, 0.0040055, 0.019293677, -0.99980575, -0.0017296383, 0.9998126, 0.01928687, 24, 0.966, -9.028)
+
+[node name="MeshInstance3D90" parent="." unique_id=2138752465 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-1, -8.742278e-08, 3.821371e-15, 0, -4.371139e-08, -1, 8.742278e-08, -1, 4.371139e-08, 24, 0.972, -6.9880266)
+
+[node name="MeshInstance3D91" parent="." unique_id=203553592 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 24, 1.9381082, -8)
+
+[node name="MeshInstance3D92" parent="." unique_id=1611084714 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24, 0, -8)
+
+[node name="MeshInstance3D93" parent="." unique_id=1620473018 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(0.99999046, 0.0016520778, 0.0040381113, 0.0040055, 0.019293677, -0.99980575, -0.0017296383, 0.9998126, 0.01928687, 26, 0.966, -9.028)
+
+[node name="MeshInstance3D94" parent="." unique_id=1417992583 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-1, -8.742278e-08, 3.821371e-15, 0, -4.371139e-08, -1, 8.742278e-08, -1, 4.371139e-08, 26, 0.972, -6.9880266)
+
+[node name="MeshInstance3D95" parent="." unique_id=984705689 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 26, 1.9381082, -8)
+
+[node name="MeshInstance3D96" parent="." unique_id=972564389 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26, 0, -8)
+
+[node name="MeshInstance3D97" parent="." unique_id=2052081529 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(0.99999046, 0.0016520778, 0.0040381113, 0.0040055, 0.019293677, -0.99980575, -0.0017296383, 0.9998126, 0.01928687, 28, 0.966, -9.028)
+
+[node name="MeshInstance3D98" parent="." unique_id=1663504768 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-1, -8.742278e-08, 3.821371e-15, 0, -4.371139e-08, -1, 8.742278e-08, -1, 4.371139e-08, 28, 0.972, -6.9880266)
+
+[node name="MeshInstance3D99" parent="." unique_id=2126559305 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 28, 1.9381082, -8)
+
+[node name="MeshInstance3D100" parent="." unique_id=1969620354 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 0, -8)
+
+[node name="MeshInstance3D101" parent="." unique_id=373039491 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(0.99999046, 0.0016520778, 0.0040381113, 0.0040055, 0.019293677, -0.99980575, -0.0017296383, 0.9998126, 0.01928687, 30, 0.966, -9.028)
+
+[node name="MeshInstance3D102" parent="." unique_id=1114668422 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-1, -8.742278e-08, 3.821371e-15, 0, -4.371139e-08, -1, 8.742278e-08, -1, 4.371139e-08, 30, 0.972, -6.9880266)
+
+[node name="MeshInstance3D103" parent="." unique_id=778577856 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 30, 1.9381082, -8)
+
+[node name="MeshInstance3D104" parent="." unique_id=2117830403 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30, 0, -8)
+
+[node name="MeshInstance3D105" parent="." unique_id=2080165536 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(0.99999046, 0.0016520778, 0.0040381113, 0.0040055, 0.019293677, -0.99980575, -0.0017296383, 0.9998126, 0.01928687, 30, 0.966, -9.028)
+
+[node name="MeshInstance3D106" parent="." unique_id=2079949405 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-1, -8.742278e-08, 3.821371e-15, 0, -4.371139e-08, -1, 8.742278e-08, -1, 4.371139e-08, 30, 0.972, -6.9880266)
+
+[node name="MeshInstance3D107" parent="." unique_id=2072259279 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 30, 1.9381082, -8)
+
+[node name="MeshInstance3D108" parent="." unique_id=1784050631 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30, 0, -8)
+
+[node name="MeshInstance3D109" parent="." unique_id=1211541861 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(0.99999046, 0.0016520778, 0.0040381113, 0.0040055, 0.019293677, -0.99980575, -0.0017296383, 0.9998126, 0.01928687, 32, 0.966, -9.028)
+
+[node name="MeshInstance3D110" parent="." unique_id=1998441069 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-1, -8.742278e-08, 3.821371e-15, 0, -4.371139e-08, -1, 8.742278e-08, -1, 4.371139e-08, 32, 0.972, -6.9880266)
+
+[node name="MeshInstance3D111" parent="." unique_id=382533560 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 32, 1.9381082, -8)
+
+[node name="MeshInstance3D112" parent="." unique_id=688936008 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32, 0, -8)
+
+[node name="MeshInstance3D113" parent="." unique_id=1326905928 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(0.99999046, 0.0016520778, 0.0040381113, 0.0040055, 0.019293677, -0.99980575, -0.0017296383, 0.9998126, 0.01928687, 34, 0.966, -9.028)
+
+[node name="MeshInstance3D114" parent="." unique_id=1705003751 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-1, -8.742278e-08, 3.821371e-15, 0, -4.371139e-08, -1, 8.742278e-08, -1, 4.371139e-08, 34, 0.972, -6.9880266)
+
+[node name="MeshInstance3D115" parent="." unique_id=1039121263 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 34, 1.9381082, -8)
+
+[node name="MeshInstance3D116" parent="." unique_id=1795881394 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34, 0, -8)
+
+[node name="MeshInstance3D117" parent="." unique_id=541156894 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(0.99999046, 0.0016520778, 0.0040381113, 0.0040055, 0.019293677, -0.99980575, -0.0017296383, 0.9998126, 0.01928687, 36, 0.966, -9.028)
+
+[node name="MeshInstance3D118" parent="." unique_id=877041499 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-1, -8.742278e-08, 3.821371e-15, 0, -4.371139e-08, -1, 8.742278e-08, -1, 4.371139e-08, 36, 0.972, -6.9880266)
+
+[node name="MeshInstance3D119" parent="." unique_id=75006943 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 36, 1.9381082, -8)
+
+[node name="MeshInstance3D120" parent="." unique_id=449811411 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 36, 0, -8)
+
+[node name="MeshInstance3D121" parent="." unique_id=1794569221 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(0.99999046, 0.0016520778, 0.0040381113, 0.0040055, 0.019293677, -0.99980575, -0.0017296383, 0.9998126, 0.01928687, 38, 0.966, -9.028)
+
+[node name="MeshInstance3D122" parent="." unique_id=631750833 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-1, -8.742278e-08, 3.821371e-15, 0, -4.371139e-08, -1, 8.742278e-08, -1, 4.371139e-08, 38, 0.972, -6.9880266)
+
+[node name="MeshInstance3D123" parent="." unique_id=603549894 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 38, 1.9381082, -8)
+
+[node name="MeshInstance3D124" parent="." unique_id=1054008455 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 38, 0, -8)
+
+[node name="MeshInstance3D125" parent="." unique_id=2131736524 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(0.99999845, 0.0017453285, -8.938805e-09, -8.864113e-09, -4.2803194e-08, -0.99999994, -0.0017453282, 0.9999986, -4.278765e-08, 40, 0.966, -9.028)
+
+[node name="MeshInstance3D385" parent="." unique_id=1383917584 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(0.99999845, 0.0017453285, -8.938805e-09, -8.864113e-09, -4.2803194e-08, -0.99999994, -0.0017453282, 0.9999986, -4.278765e-08, 42, 0.966, -1.0279999)
+
+[node name="MeshInstance3D126" parent="." unique_id=1274596753 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-4.371139e-08, -1, 4.371139e-08, 0, -4.371139e-08, -1, 1, -4.371139e-08, 1.9106855e-15, 41, 0.972, -7.9880266)
+
+[node name="MeshInstance3D127" parent="." unique_id=807424787 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 40, 1.9381082, -8)
+
+[node name="MeshInstance3D128" parent="." unique_id=1674338375 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40, 0, -8)
+
+[node name="MeshInstance3D129" parent="." unique_id=1543268979 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-4.371139e-08, -1, 4.371139e-08, 0, -4.371139e-08, -1, 1, -4.371139e-08, 1.9106855e-15, 41, 0.972, -5.9880266)
+
+[node name="MeshInstance3D132" parent="." unique_id=315390505 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-4.371139e-08, 1, -4.371139e-08, 0, -4.371139e-08, -1, -1, -4.371139e-08, 1.9106855e-15, 39, 0.972, -5.9880266)
+
+[node name="MeshInstance3D130" parent="." unique_id=944547056 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 40, 1.9381082, -6)
+
+[node name="MeshInstance3D131" parent="." unique_id=1318655489 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40, 0, -6)
+
+[node name="MeshInstance3D133" parent="." unique_id=237851833 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-4.371139e-08, -1, 4.371139e-08, 0, -4.371139e-08, -1, 1, -4.371139e-08, 1.9106855e-15, 41, 0.972, -3.9880266)
+
+[node name="MeshInstance3D134" parent="." unique_id=354060644 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-4.371139e-08, 1, -4.371139e-08, 0, -4.371139e-08, -1, -1, -4.371139e-08, 1.9106855e-15, 39, 0.972, -3.9880266)
+
+[node name="MeshInstance3D135" parent="." unique_id=1952393270 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 40, 1.9381082, -4)
+
+[node name="MeshInstance3D136" parent="." unique_id=896564533 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40, 0, -4)
+
+[node name="MeshInstance3D137" parent="." unique_id=278644773 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-4.371139e-08, -1, 4.371139e-08, 0, -4.371139e-08, -1, 1, -4.371139e-08, 1.9106855e-15, 41, 0.972, -1.9880266)
+
+[node name="MeshInstance3D138" parent="." unique_id=160163909 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-4.371139e-08, 1, -4.371139e-08, 0, -4.371139e-08, -1, -1, -4.371139e-08, 1.9106855e-15, 39, 0.972, -1.9880266)
+
+[node name="MeshInstance3D139" parent="." unique_id=1085953142 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 40, 1.9381082, -2)
+
+[node name="MeshInstance3D140" parent="." unique_id=227603953 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40, 0, -2)
+
+[node name="MeshInstance3D142" parent="." unique_id=99664869 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-4.371139e-08, 1, -4.371139e-08, 0, -4.371139e-08, -1, -1, -4.371139e-08, 1.9106855e-15, 39, 0.972, 0.011973381)
+
+[node name="MeshInstance3D396" parent="." unique_id=1140499897 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 3.821371e-15, 4.371139e-08, -1, 1, -4.371139e-08, 1.9106855e-15, 51, 0.972, 0.011973381)
+
+[node name="MeshInstance3D143" parent="." unique_id=107797448 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 40, 1.9381082, 0)
+
+[node name="MeshInstance3D144" parent="." unique_id=1002664215 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40, 0, 0)
+
+[node name="MeshInstance3D344" parent="." unique_id=105746607 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 42, 1.9381082, 0)
+
+[node name="MeshInstance3D345" parent="." unique_id=987900103 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42, 0, 0)
+
+[node name="MeshInstance3D346" parent="." unique_id=1974091568 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 42, 1.9381082, 0)
+
+[node name="MeshInstance3D347" parent="." unique_id=905516190 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42, 0, 0)
+
+[node name="MeshInstance3D348" parent="." unique_id=1063538086 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 44, 1.9381082, 0)
+
+[node name="MeshInstance3D349" parent="." unique_id=1660632759 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 44, 0, 0)
+
+[node name="MeshInstance3D350" parent="." unique_id=747618319 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 44, 1.9381082, 2)
+
+[node name="MeshInstance3D351" parent="." unique_id=80462630 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 44, 0, 2)
+
+[node name="MeshInstance3D352" parent="." unique_id=1737796890 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 44, 1.9381082, -2)
+
+[node name="MeshInstance3D353" parent="." unique_id=2038863616 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 44, 0, -2)
+
+[node name="MeshInstance3D354" parent="." unique_id=82904621 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 44, 1.9381082, -4)
+
+[node name="MeshInstance3D355" parent="." unique_id=874740937 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 44, 0, -4)
+
+[node name="MeshInstance3D356" parent="." unique_id=1116750784 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 44, 1.9381082, 4)
+
+[node name="MeshInstance3D357" parent="." unique_id=1227162864 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 44, 0, 4)
+
+[node name="MeshInstance3D358" parent="." unique_id=546660840 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 46, 1.9381082, 4)
+
+[node name="MeshInstance3D359" parent="." unique_id=61384721 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 46, 0, 4)
+
+[node name="MeshInstance3D360" parent="." unique_id=613551417 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 46, 1.9381082, 2)
+
+[node name="MeshInstance3D361" parent="." unique_id=1476427149 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 46, 0, 2)
+
+[node name="MeshInstance3D362" parent="." unique_id=283214549 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 46, 1.9381082, 0)
+
+[node name="MeshInstance3D363" parent="." unique_id=76167901 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 46, 0, 0)
+
+[node name="MeshInstance3D364" parent="." unique_id=1640682635 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 46, 1.9381082, -2)
+
+[node name="MeshInstance3D365" parent="." unique_id=550030931 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 46, 0, -2)
+
+[node name="MeshInstance3D366" parent="." unique_id=981109914 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 46, 1.9381082, -4)
+
+[node name="MeshInstance3D367" parent="." unique_id=1220883152 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 46, 0, -4)
+
+[node name="MeshInstance3D368" parent="." unique_id=1153648145 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 48, 1.9381082, -4)
+
+[node name="MeshInstance3D369" parent="." unique_id=277931278 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 48, 0, -4)
+
+[node name="MeshInstance3D370" parent="." unique_id=1978100480 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 48, 1.9381082, -2)
+
+[node name="MeshInstance3D371" parent="." unique_id=940174649 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 48, 0, -2)
+
+[node name="MeshInstance3D372" parent="." unique_id=1952125215 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 48, 1.9381082, 0)
+
+[node name="MeshInstance3D373" parent="." unique_id=2091551995 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 48, 0, 0)
+
+[node name="MeshInstance3D399" parent="." unique_id=1762214244 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 50, 1.9381082, 0)
+
+[node name="MeshInstance3D400" parent="." unique_id=1166327000 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50, 0, 0)
+
+[node name="MeshInstance3D374" parent="." unique_id=723799989 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 48, 1.9381082, 2)
+
+[node name="MeshInstance3D375" parent="." unique_id=530334966 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 48, 0, 2)
+
+[node name="MeshInstance3D376" parent="." unique_id=1043236150 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 48, 1.9381082, 4)
+
+[node name="MeshInstance3D377" parent="." unique_id=1468465617 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 48, 0, 4)
+
+[node name="MeshInstance3D378" parent="." unique_id=1543805594 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 48, 1.9381082, 4)
+
+[node name="MeshInstance3D379" parent="." unique_id=1939936484 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 48, 0, 4)
+
+[node name="MeshInstance3D58" parent="." unique_id=1142234934 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1.3113416e-07, 1, 4.371139e-08, 3.821371e-15, 4.371139e-08, -1, -1, 1.3113416e-07, 1.9106855e-15, 15, 0.972, -7.9880266)
+
+[node name="MeshInstance3D59" parent="." unique_id=599908297 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 16, 1.9381082, -8)
+
+[node name="MeshInstance3D45" parent="." unique_id=1022080710 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 16, 1.9381082, -2)
+
+[node name="MeshInstance3D44" parent="." unique_id=218080465 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 16, 1.9381082, 2)
+
+[node name="MeshInstance3D141" parent="." unique_id=1116766947 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 4)
+
+[node name="MeshInstance3D145" parent="." unique_id=631039461 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-9.934766e-08, -1, -3.821371e-15, 4.371139e-08, -5.2125306e-16, -1, 1, -9.934766e-08, 4.371139e-08, 17, 0.972, 4.0119734)
+
+[node name="MeshInstance3D146" parent="." unique_id=135833722 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1.3113416e-07, 1, 4.371139e-08, 3.821371e-15, 4.371139e-08, -1, -1, 1.3113416e-07, 1.9106855e-15, 15, 0.972, 4.0119734)
+
+[node name="MeshInstance3D150" parent="." unique_id=804573866 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1, 0, -4.371139e-08, -4.371139e-08, 1.9106855e-15, -1, 0, 1, 1.9106855e-15, 14, 0.972, 5.0119734)
+
+[node name="MeshInstance3D153" parent="." unique_id=124677586 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-1, 8.742278e-08, 0, 3.821371e-15, 4.371139e-08, -1, -8.742278e-08, -1, -4.371139e-08, 14, 0.972, 7.0119734)
+
+[node name="MeshInstance3D147" parent="." unique_id=219861841 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 16, 1.9381082, 4)
+
+[node name="MeshInstance3D148" parent="." unique_id=1354560241 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 6)
+
+[node name="MeshInstance3D152" parent="." unique_id=1098632660 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, 6)
+
+[node name="MeshInstance3D149" parent="." unique_id=1850871955 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-9.934766e-08, -1, -3.821371e-15, 4.371139e-08, -5.2125306e-16, -1, 1, -9.934766e-08, 4.371139e-08, 17, 0.972, 6.0119734)
+
+[node name="MeshInstance3D151" parent="." unique_id=1604424030 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 16, 1.9381082, 6)
+
+[node name="MeshInstance3D184" parent="." unique_id=225029321 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 8)
+
+[node name="MeshInstance3D185" parent="." unique_id=440704556 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-9.934766e-08, -1, -3.821371e-15, 4.371139e-08, -5.2125306e-16, -1, 1, -9.934766e-08, 4.371139e-08, 17, 0.972, 8.011973)
+
+[node name="MeshInstance3D187" parent="." unique_id=1002409782 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1.3113416e-07, 1, 4.371139e-08, 3.821371e-15, 4.371139e-08, -1, -1, 1.3113416e-07, 1.9106855e-15, 15, 0.972, 8.011973)
+
+[node name="MeshInstance3D194" parent="." unique_id=1971849578 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1.3113416e-07, 1, 4.371139e-08, 3.821371e-15, 4.371139e-08, -1, -1, 1.3113416e-07, 1.9106855e-15, 15, 0.972, 10.011973)
+
+[node name="MeshInstance3D186" parent="." unique_id=900367444 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 16, 1.9381082, 8)
+
+[node name="MeshInstance3D188" parent="." unique_id=243013399 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 10)
+
+[node name="MeshInstance3D189" parent="." unique_id=688962181 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-9.934766e-08, -1, -3.821371e-15, 4.371139e-08, -5.2125306e-16, -1, 1, -9.934766e-08, 4.371139e-08, 17, 0.972, 10.011973)
+
+[node name="MeshInstance3D190" parent="." unique_id=839936913 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1, 0, -4.371139e-08, -4.371139e-08, 1.9106855e-15, -1, 0, 1, 1.9106855e-15, 14, 0.972, 11.011973)
+
+[node name="MeshInstance3D197" parent="." unique_id=119259155 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1.1924881e-08, 1, 0, 4.371139e-08, -5.2125306e-16, -1, -1, 1.1924881e-08, -4.371139e-08, 13, 0.972, 12.011973)
+
+[node name="MeshInstance3D212" parent="." unique_id=1089944094 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 3.821371e-15, 4.371139e-08, -1, 1, -4.371139e-08, 1.9106855e-15, 25, 0.972, 12.011973)
+
+[node name="MeshInstance3D198" parent="." unique_id=1722028196 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-1, -3.1786506e-08, -4.371139e-08, 4.371139e-08, -5.2125306e-16, -1, 3.1786506e-08, -1, 1.9106855e-15, 14, 0.972, 13.011973)
+
+[node name="MeshInstance3D199" parent="." unique_id=239743319 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-1, -3.1786506e-08, -4.371139e-08, 4.371139e-08, -5.2125306e-16, -1, 3.1786506e-08, -1, 1.9106855e-15, 16, 0.972, 13.011973)
+
+[node name="MeshInstance3D200" parent="." unique_id=612014528 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1, 1.9071906e-07, -3.821371e-15, -1.2157966e-14, 4.371139e-08, -1, -1.9071906e-07, 1, 4.371139e-08, 18, 0.972, 11.011973)
+
+[node name="MeshInstance3D191" parent="." unique_id=873272559 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 16, 1.9381082, 10)
+
+[node name="MeshInstance3D213" parent="." unique_id=1148945985 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1.3113416e-07, 1, 4.371139e-08, 3.821371e-15, 4.371139e-08, -1, -1, 1.3113416e-07, 1.9106855e-15, 23, 0.972, 10.011973)
+
+[node name="MeshInstance3D216" parent="." unique_id=1851016770 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24, 0, 10)
+
+[node name="MeshInstance3D217" parent="." unique_id=1034044463 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-9.934766e-08, -1, -3.821371e-15, 4.371139e-08, -5.2125306e-16, -1, 1, -9.934766e-08, 4.371139e-08, 25, 0.972, 10.011973)
+
+[node name="MeshInstance3D218" parent="." unique_id=1450305554 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 24, 1.9381082, 10)
+
+[node name="MeshInstance3D231" parent="." unique_id=1242823818 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1.3113416e-07, 1, 4.371139e-08, 3.821371e-15, 4.371139e-08, -1, -1, 1.3113416e-07, 1.9106855e-15, 23, 0.972, 14.011973)
+
+[node name="MeshInstance3D232" parent="." unique_id=1486957029 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24, 0, 14)
+
+[node name="MeshInstance3D233" parent="." unique_id=1232881923 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-9.934766e-08, -1, -3.821371e-15, 4.371139e-08, -5.2125306e-16, -1, 1, -9.934766e-08, 4.371139e-08, 25, 0.972, 14.011973)
+
+[node name="MeshInstance3D234" parent="." unique_id=2143526339 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 24, 1.9381082, 14)
+
+[node name="MeshInstance3D235" parent="." unique_id=1699477681 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1.3113416e-07, 1, 4.371139e-08, 3.821371e-15, 4.371139e-08, -1, -1, 1.3113416e-07, 1.9106855e-15, 23, 0.972, 16.011974)
+
+[node name="MeshInstance3D236" parent="." unique_id=1877136028 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24, 0, 16)
+
+[node name="MeshInstance3D237" parent="." unique_id=24372431 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-9.934766e-08, -1, -3.821371e-15, 4.371139e-08, -5.2125306e-16, -1, 1, -9.934766e-08, 4.371139e-08, 25, 0.972, 16.011974)
+
+[node name="MeshInstance3D238" parent="." unique_id=547936939 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 24, 1.9381082, 16)
+
+[node name="MeshInstance3D239" parent="." unique_id=526254868 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1.3113416e-07, 1, 4.371139e-08, 3.821371e-15, 4.371139e-08, -1, -1, 1.3113416e-07, 1.9106855e-15, 23, 0.972, 18.011974)
+
+[node name="MeshInstance3D240" parent="." unique_id=2141626143 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24, 0, 18)
+
+[node name="MeshInstance3D241" parent="." unique_id=1522830171 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-9.934766e-08, -1, -3.821371e-15, 4.371139e-08, -5.2125306e-16, -1, 1, -9.934766e-08, 4.371139e-08, 25, 0.972, 18.011974)
+
+[node name="MeshInstance3D242" parent="." unique_id=1682969671 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 24, 1.9381082, 18)
+
+[node name="MeshInstance3D219" parent="." unique_id=2035114244 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1.3113416e-07, 1, 4.371139e-08, 3.821371e-15, 4.371139e-08, -1, -1, 1.3113416e-07, 1.9106855e-15, 23, 0.972, 8.011973)
+
+[node name="MeshInstance3D220" parent="." unique_id=333922816 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24, 0, 8)
+
+[node name="MeshInstance3D221" parent="." unique_id=126088574 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-9.934766e-08, -1, -3.821371e-15, 4.371139e-08, -5.2125306e-16, -1, 1, -9.934766e-08, 4.371139e-08, 25, 0.972, 8.011973)
+
+[node name="MeshInstance3D222" parent="." unique_id=1188528792 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 24, 1.9381082, 8)
+
+[node name="MeshInstance3D223" parent="." unique_id=1400752770 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1.3113416e-07, 1, 4.371139e-08, 3.821371e-15, 4.371139e-08, -1, -1, 1.3113416e-07, 1.9106855e-15, 23, 0.972, 6.0119734)
+
+[node name="MeshInstance3D224" parent="." unique_id=466499306 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24, 0, 6)
+
+[node name="MeshInstance3D225" parent="." unique_id=191755225 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-9.934766e-08, -1, -3.821371e-15, 4.371139e-08, -5.2125306e-16, -1, 1, -9.934766e-08, 4.371139e-08, 25, 0.972, 6.0119734)
+
+[node name="MeshInstance3D226" parent="." unique_id=463168978 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 24, 1.9381082, 6)
+
+[node name="MeshInstance3D227" parent="." unique_id=1498901090 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1.3113416e-07, 1, 4.371139e-08, 3.821371e-15, 4.371139e-08, -1, -1, 1.3113416e-07, 1.9106855e-15, 23, 0.972, 4.0119734)
+
+[node name="MeshInstance3D228" parent="." unique_id=694731792 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24, 0, 4)
+
+[node name="MeshInstance3D229" parent="." unique_id=325988736 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-9.934766e-08, -1, -3.821371e-15, 4.371139e-08, -5.2125306e-16, -1, 1, -9.934766e-08, 4.371139e-08, 25, 0.972, 4.0119734)
+
+[node name="MeshInstance3D230" parent="." unique_id=772648208 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 24, 1.9381082, 4)
+
+[node name="MeshInstance3D244" parent="." unique_id=2016193212 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1.3113416e-07, 1, 4.371139e-08, 3.821371e-15, 4.371139e-08, -1, -1, 1.3113416e-07, 1.9106855e-15, 23, 0.972, 4.0119734)
+
+[node name="MeshInstance3D245" parent="." unique_id=87548754 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24, 0, 4)
+
+[node name="MeshInstance3D246" parent="." unique_id=692057505 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-9.934766e-08, -1, -3.821371e-15, 4.371139e-08, -5.2125306e-16, -1, 1, -9.934766e-08, 4.371139e-08, 25, 0.972, 4.0119734)
+
+[node name="MeshInstance3D247" parent="." unique_id=1338791740 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 24, 1.9381082, 4)
+
+[node name="MeshInstance3D257" parent="." unique_id=2136304492 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 0, 4)
+
+[node name="MeshInstance3D261" parent="." unique_id=146905981 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-9.934766e-08, -1, -3.821371e-15, 4.371139e-08, -5.2125306e-16, -1, 1, -9.934766e-08, 4.371139e-08, 29, 0.972, 4.0119734)
+
+[node name="MeshInstance3D262" parent="." unique_id=1211710060 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1.3113416e-07, 1, 4.371139e-08, 3.821371e-15, 4.371139e-08, -1, -1, 1.3113416e-07, 1.9106855e-15, 27, 0.972, 4.0119734)
+
+[node name="MeshInstance3D263" parent="." unique_id=291198599 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 28, 1.9381082, 4)
+
+[node name="MeshInstance3D264" parent="." unique_id=1052668101 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 0, 6)
+
+[node name="MeshInstance3D265" parent="." unique_id=650144954 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-9.934766e-08, -1, -3.821371e-15, 4.371139e-08, -5.2125306e-16, -1, 1, -9.934766e-08, 4.371139e-08, 29, 0.972, 6.0119734)
+
+[node name="MeshInstance3D266" parent="." unique_id=1472097121 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1.3113416e-07, 1, 4.371139e-08, 3.821371e-15, 4.371139e-08, -1, -1, 1.3113416e-07, 1.9106855e-15, 27, 0.972, 6.0119734)
+
+[node name="MeshInstance3D267" parent="." unique_id=296847038 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 28, 1.9381082, 6)
+
+[node name="MeshInstance3D268" parent="." unique_id=1970551198 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 0, 8)
+
+[node name="MeshInstance3D269" parent="." unique_id=161545746 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-9.934766e-08, -1, -3.821371e-15, 4.371139e-08, -5.2125306e-16, -1, 1, -9.934766e-08, 4.371139e-08, 29, 0.972, 8.011973)
+
+[node name="MeshInstance3D270" parent="." unique_id=1909508748 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1.3113416e-07, 1, 4.371139e-08, 3.821371e-15, 4.371139e-08, -1, -1, 1.3113416e-07, 1.9106855e-15, 27, 0.972, 8.011973)
+
+[node name="MeshInstance3D271" parent="." unique_id=314303023 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 28, 1.9381082, 8)
+
+[node name="MeshInstance3D288" parent="." unique_id=1935371247 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34, 0, 14)
+
+[node name="MeshInstance3D292" parent="." unique_id=1811381655 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-9.934766e-08, -1, -3.821371e-15, 4.371139e-08, -5.2125306e-16, -1, 1, -9.934766e-08, 4.371139e-08, 35, 0.972, 14.011973)
+
+[node name="MeshInstance3D293" parent="." unique_id=513219377 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1.3113416e-07, 1, 4.371139e-08, 3.821371e-15, 4.371139e-08, -1, -1, 1.3113416e-07, 1.9106855e-15, 33, 0.972, 14.011973)
+
+[node name="MeshInstance3D294" parent="." unique_id=663630681 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 34, 1.9381082, 14)
+
+[node name="MeshInstance3D312" parent="." unique_id=444980527 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34, 0, 10)
+
+[node name="MeshInstance3D313" parent="." unique_id=886067379 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-9.934766e-08, -1, -3.821371e-15, 4.371139e-08, -5.2125306e-16, -1, 1, -9.934766e-08, 4.371139e-08, 35, 0.972, 10.011973)
+
+[node name="MeshInstance3D314" parent="." unique_id=2066353279 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1.3113416e-07, 1, 4.371139e-08, 3.821371e-15, 4.371139e-08, -1, -1, 1.3113416e-07, 1.9106855e-15, 33, 0.972, 10.011973)
+
+[node name="MeshInstance3D315" parent="." unique_id=321948626 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 34, 1.9381082, 10)
+
+[node name="MeshInstance3D316" parent="." unique_id=1653368900 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34, 0, 8)
+
+[node name="MeshInstance3D317" parent="." unique_id=2019138604 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-9.934766e-08, -1, -3.821371e-15, 4.371139e-08, -5.2125306e-16, -1, 1, -9.934766e-08, 4.371139e-08, 35, 0.972, 8.011973)
+
+[node name="MeshInstance3D318" parent="." unique_id=476684181 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1.3113416e-07, 1, 4.371139e-08, 3.821371e-15, 4.371139e-08, -1, -1, 1.3113416e-07, 1.9106855e-15, 33, 0.972, 8.011973)
+
+[node name="MeshInstance3D319" parent="." unique_id=1934610113 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 34, 1.9381082, 8)
+
+[node name="MeshInstance3D332" parent="." unique_id=18798817 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40, 0, 4)
+
+[node name="MeshInstance3D337" parent="." unique_id=10991452 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-9.934766e-08, -1, -3.821371e-15, 4.371139e-08, -5.2125306e-16, -1, 1, -9.934766e-08, 4.371139e-08, 41, 0.972, 4.0119734)
+
+[node name="MeshInstance3D338" parent="." unique_id=604519178 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1.3113416e-07, 1, 4.371139e-08, 3.821371e-15, 4.371139e-08, -1, -1, 1.3113416e-07, 1.9106855e-15, 39, 0.972, 4.0119734)
+
+[node name="MeshInstance3D339" parent="." unique_id=390964152 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 40, 1.9381082, 4)
+
+[node name="MeshInstance3D340" parent="." unique_id=1260029933 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40, 0, 2)
+
+[node name="MeshInstance3D341" parent="." unique_id=1222716573 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-9.934766e-08, -1, -3.821371e-15, 4.371139e-08, -5.2125306e-16, -1, 1, -9.934766e-08, 4.371139e-08, 41, 0.972, 2.0119734)
+
+[node name="MeshInstance3D342" parent="." unique_id=1576068413 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1.3113416e-07, 1, 4.371139e-08, 3.821371e-15, 4.371139e-08, -1, -1, 1.3113416e-07, 1.9106855e-15, 39, 0.972, 2.0119734)
+
+[node name="MeshInstance3D380" parent="." unique_id=207024685 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-4.371139e-08, 1, -4.371139e-08, 0, -4.371139e-08, -1, -1, -4.371139e-08, 1.9106855e-15, 43, 0.972, -3.9880266)
+
+[node name="MeshInstance3D381" parent="." unique_id=534818642 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-4.371139e-08, 1, -4.371139e-08, 0, -4.371139e-08, -1, -1, -4.371139e-08, 1.9106855e-15, 43, 0.972, -1.9880266)
+
+[node name="MeshInstance3D382" parent="." unique_id=2082538259 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1.3113416e-07, 1, 4.371139e-08, 3.821371e-15, 4.371139e-08, -1, -1, 1.3113416e-07, 1.9106855e-15, 43, 0.972, 4.0119734)
+
+[node name="MeshInstance3D383" parent="." unique_id=1512298846 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1.3113416e-07, 1, 4.371139e-08, 3.821371e-15, 4.371139e-08, -1, -1, 1.3113416e-07, 1.9106855e-15, 43, 0.972, 2.0119734)
+
+[node name="MeshInstance3D386" parent="." unique_id=1144032645 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 3.821371e-15, 4.371139e-08, -1, 1, -4.371139e-08, 1.9106855e-15, 49, 0.972, -3.9880266)
+
+[node name="MeshInstance3D387" parent="." unique_id=2137457018 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 3.821371e-15, 4.371139e-08, -1, 1, -4.371139e-08, 1.9106855e-15, 49, 0.972, -1.9880266)
+
+[node name="MeshInstance3D388" parent="." unique_id=2039265914 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-1.6292068e-07, -1, -4.371139e-08, 3.821371e-15, 4.371139e-08, -1, 1, -1.6292068e-07, -3.300118e-15, 49, 0.972, 4.0119734)
+
+[node name="MeshInstance3D389" parent="." unique_id=929083953 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-1.6292068e-07, -1, -4.371139e-08, 3.821371e-15, 4.371139e-08, -1, 1, -1.6292068e-07, -3.300118e-15, 49, 0.972, 2.0119734)
+
+[node name="MeshInstance3D343" parent="." unique_id=2057671688 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 40, 1.9381082, 2)
+
+[node name="MeshInstance3D320" parent="." unique_id=1321504677 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34, 0, 6)
+
+[node name="MeshInstance3D322" parent="." unique_id=1908440191 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1.3113416e-07, 1, 4.371139e-08, 3.821371e-15, 4.371139e-08, -1, -1, 1.3113416e-07, 1.9106855e-15, 33, 0.972, 6.0119734)
+
+[node name="MeshInstance3D336" parent="." unique_id=1551717287 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 3.821371e-15, 4.371139e-08, -1, 1, -4.371139e-08, 1.9106855e-15, 41, 0.972, 6.0119734)
+
+[node name="MeshInstance3D323" parent="." unique_id=1467391498 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 34, 1.9381082, 6)
+
+[node name="MeshInstance3D295" parent="." unique_id=686934740 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34, 0, 16)
+
+[node name="MeshInstance3D296" parent="." unique_id=1082450716 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-9.934766e-08, -1, -3.821371e-15, 4.371139e-08, -5.2125306e-16, -1, 1, -9.934766e-08, 4.371139e-08, 35, 0.972, 16.011974)
+
+[node name="MeshInstance3D297" parent="." unique_id=256662821 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1.3113416e-07, 1, 4.371139e-08, 3.821371e-15, 4.371139e-08, -1, -1, 1.3113416e-07, 1.9106855e-15, 33, 0.972, 16.011974)
+
+[node name="MeshInstance3D298" parent="." unique_id=1479609050 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 34, 1.9381082, 16)
+
+[node name="MeshInstance3D299" parent="." unique_id=419724069 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34, 0, 18)
+
+[node name="MeshInstance3D300" parent="." unique_id=165905647 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-9.934766e-08, -1, -3.821371e-15, 4.371139e-08, -5.2125306e-16, -1, 1, -9.934766e-08, 4.371139e-08, 35, 0.972, 18.011974)
+
+[node name="MeshInstance3D301" parent="." unique_id=1833116689 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1.3113416e-07, 1, 4.371139e-08, 3.821371e-15, 4.371139e-08, -1, -1, 1.3113416e-07, 1.9106855e-15, 33, 0.972, 18.011974)
+
+[node name="MeshInstance3D311" parent="." unique_id=2102842899 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1.3113416e-07, 1, 4.371139e-08, 3.821371e-15, 4.371139e-08, -1, -1, 1.3113416e-07, 1.9106855e-15, 31, 0.972, 20.011974)
+
+[node name="MeshInstance3D302" parent="." unique_id=1168538300 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 34, 1.9381082, 18)
+
+[node name="MeshInstance3D303" parent="." unique_id=437257864 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34, 0, 20)
+
+[node name="MeshInstance3D304" parent="." unique_id=987593240 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-9.934766e-08, -1, -3.821371e-15, 4.371139e-08, -5.2125306e-16, -1, 1, -9.934766e-08, 4.371139e-08, 35, 0.972, 20.011974)
+
+[node name="MeshInstance3D305" parent="." unique_id=861600630 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-1, -3.1786506e-08, -4.371139e-08, 4.371139e-08, -5.2125306e-16, -1, 3.1786506e-08, -1, 1.9106855e-15, 34, 0.972, 21.011974)
+
+[node name="MeshInstance3D324" parent="." unique_id=1360309249 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1, -1.7484555e-07, -3.821371e-15, 3.821371e-15, 4.371139e-08, -1, 1.7484555e-07, 1, 4.371139e-08, 34, 0.972, 5.0119743)
+
+[node name="MeshInstance3D306" parent="." unique_id=818200583 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 34, 1.9381082, 20)
+
+[node name="MeshInstance3D272" parent="." unique_id=1092721593 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 0, 10)
+
+[node name="MeshInstance3D273" parent="." unique_id=1835854866 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-9.934766e-08, -1, -3.821371e-15, 4.371139e-08, -5.2125306e-16, -1, 1, -9.934766e-08, 4.371139e-08, 29, 0.972, 10.011973)
+
+[node name="MeshInstance3D274" parent="." unique_id=1507616064 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1.3113416e-07, 1, 4.371139e-08, 3.821371e-15, 4.371139e-08, -1, -1, 1.3113416e-07, 1.9106855e-15, 27, 0.972, 10.011973)
+
+[node name="MeshInstance3D275" parent="." unique_id=2036806654 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 28, 1.9381082, 10)
+
+[node name="MeshInstance3D276" parent="." unique_id=1097783468 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 0, 12)
+
+[node name="MeshInstance3D278" parent="." unique_id=1524984816 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1.3113416e-07, 1, 4.371139e-08, 3.821371e-15, 4.371139e-08, -1, -1, 1.3113416e-07, 1.9106855e-15, 27, 0.972, 12.011973)
+
+[node name="MeshInstance3D279" parent="." unique_id=1061504542 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 28, 1.9381082, 12)
+
+[node name="MeshInstance3D248" parent="." unique_id=380209137 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1.3113416e-07, 1, 4.371139e-08, 3.821371e-15, 4.371139e-08, -1, -1, 1.3113416e-07, 1.9106855e-15, 23, 0.972, 2.0119734)
+
+[node name="MeshInstance3D252" parent="." unique_id=712871090 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 3.821371e-15, 4.371139e-08, -1, 1, -4.371139e-08, 1.9106855e-15, 29, 0.972, 2.0119734)
+
+[node name="MeshInstance3D249" parent="." unique_id=1754710844 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24, 0, 2)
+
+[node name="MeshInstance3D251" parent="." unique_id=874534541 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 24, 1.9381082, 2)
+
+[node name="MeshInstance3D192" parent="." unique_id=103319680 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 12)
+
+[node name="MeshInstance3D193" parent="." unique_id=1751420858 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, 12)
+
+[node name="MeshInstance3D195" parent="." unique_id=442273317 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 16, 1.9381082, 12)
+
+[node name="MeshInstance3D201" parent="." unique_id=613952699 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-1, -3.1786506e-08, -4.371139e-08, 4.371139e-08, -5.2125306e-16, -1, 3.1786506e-08, -1, 1.9106855e-15, 18, 0.972, 13.011973)
+
+[node name="MeshInstance3D202" parent="." unique_id=309520704 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 0, 12)
+
+[node name="MeshInstance3D203" parent="." unique_id=1460217976 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 18, 1.9381082, 12)
+
+[node name="MeshInstance3D204" parent="." unique_id=579566282 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1, 1.9071906e-07, -3.821371e-15, -1.2157966e-14, 4.371139e-08, -1, -1.9071906e-07, 1, 4.371139e-08, 20, 0.972, 11.011973)
+
+[node name="MeshInstance3D205" parent="." unique_id=1172235760 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-1, -3.1786506e-08, -4.371139e-08, 4.371139e-08, -5.2125306e-16, -1, 3.1786506e-08, -1, 1.9106855e-15, 20, 0.972, 13.011973)
+
+[node name="MeshInstance3D206" parent="." unique_id=3152778 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 0, 12)
+
+[node name="MeshInstance3D207" parent="." unique_id=2047766226 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 20, 1.9381082, 12)
+
+[node name="MeshInstance3D208" parent="." unique_id=2120644243 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1, 1.9071906e-07, -3.821371e-15, -1.2157966e-14, 4.371139e-08, -1, -1.9071906e-07, 1, 4.371139e-08, 22, 0.972, 11.011973)
+
+[node name="MeshInstance3D209" parent="." unique_id=1715039525 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-1, -3.1786506e-08, -4.371139e-08, 4.371139e-08, -5.2125306e-16, -1, 3.1786506e-08, -1, 1.9106855e-15, 22, 0.972, 13.011973)
+
+[node name="MeshInstance3D243" parent="." unique_id=2109140626 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-1, -3.1786506e-08, -4.371139e-08, 4.371139e-08, -5.2125306e-16, -1, 3.1786506e-08, -1, 1.9106855e-15, 24, 0.972, 19.011974)
+
+[node name="MeshInstance3D280" parent="." unique_id=1817554779 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-1, -3.1786506e-08, -4.371139e-08, 4.371139e-08, -5.2125306e-16, -1, 3.1786506e-08, -1, 1.9106855e-15, 28, 0.972, 13.011974)
+
+[node name="MeshInstance3D210" parent="." unique_id=2070304142 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, 0, 12)
+
+[node name="MeshInstance3D211" parent="." unique_id=1017342927 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 22, 1.9381082, 12)
+
+[node name="MeshInstance3D277" parent="." unique_id=668621647 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1, 1.9071906e-07, -3.821371e-15, -1.2157966e-14, 4.371139e-08, -1, -1.9071906e-07, 1, 4.371139e-08, 30, 0.972, 11.011973)
+
+[node name="MeshInstance3D281" parent="." unique_id=957105464 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-1, -3.1786506e-08, -4.371139e-08, 4.371139e-08, -5.2125306e-16, -1, 3.1786506e-08, -1, 1.9106855e-15, 30, 0.972, 13.011973)
+
+[node name="MeshInstance3D282" parent="." unique_id=513047558 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30, 0, 12)
+
+[node name="MeshInstance3D283" parent="." unique_id=965961016 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 30, 1.9381082, 12)
+
+[node name="MeshInstance3D321" parent="." unique_id=42462876 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1, 1.9071906e-07, -3.821371e-15, -1.2157966e-14, 4.371139e-08, -1, -1.9071906e-07, 1, 4.371139e-08, 36, 0.972, 5.0119734)
+
+[node name="MeshInstance3D325" parent="." unique_id=1257534406 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-1, -3.1786506e-08, -4.371139e-08, 4.371139e-08, -5.2125306e-16, -1, 3.1786506e-08, -1, 1.9106855e-15, 36, 0.972, 7.0119734)
+
+[node name="MeshInstance3D326" parent="." unique_id=206249615 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 36, 0, 6)
+
+[node name="MeshInstance3D327" parent="." unique_id=1647939593 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 36, 1.9381082, 6)
+
+[node name="MeshInstance3D328" parent="." unique_id=36700109 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1, 1.9071906e-07, -3.821371e-15, -1.2157966e-14, 4.371139e-08, -1, -1.9071906e-07, 1, 4.371139e-08, 38, 0.972, 5.0119734)
+
+[node name="MeshInstance3D329" parent="." unique_id=1280690713 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-1, -3.1786506e-08, -4.371139e-08, 4.371139e-08, -5.2125306e-16, -1, 3.1786506e-08, -1, 1.9106855e-15, 38, 0.972, 7.0119734)
+
+[node name="MeshInstance3D330" parent="." unique_id=1300170914 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 38, 0, 6)
+
+[node name="MeshInstance3D331" parent="." unique_id=974636537 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 38, 1.9381082, 6)
+
+[node name="MeshInstance3D333" parent="." unique_id=261267493 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-1, -3.1786506e-08, -4.371139e-08, 4.371139e-08, -5.2125306e-16, -1, 3.1786506e-08, -1, 1.9106855e-15, 40, 0.972, 7.0119734)
+
+[node name="MeshInstance3D390" parent="." unique_id=404087731 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-1, -3.1786506e-08, -4.371139e-08, 4.371139e-08, -5.2125306e-16, -1, 3.1786506e-08, -1, 1.9106855e-15, 46, 0.972, 5.0119734)
+
+[node name="MeshInstance3D391" parent="." unique_id=885547109 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-1, -3.1786506e-08, -4.371139e-08, 4.371139e-08, -5.2125306e-16, -1, 3.1786506e-08, -1, 1.9106855e-15, 44, 0.972, 5.0119734)
+
+[node name="MeshInstance3D392" parent="." unique_id=25959923 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-1, -3.1786506e-08, -4.371139e-08, 4.371139e-08, -5.2125306e-16, -1, 3.1786506e-08, -1, 1.9106855e-15, 48, 0.972, 5.0119734)
+
+[node name="MeshInstance3D397" parent="." unique_id=1491274362 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-1, -3.1786506e-08, -4.371139e-08, 4.371139e-08, -5.2125306e-16, -1, 3.1786506e-08, -1, 1.9106855e-15, 50, 0.972, 1.0119734)
+
+[node name="MeshInstance3D393" parent="." unique_id=1936199641 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1, -1.7484555e-07, -3.821371e-15, 3.821371e-15, 4.371139e-08, -1, 1.7484555e-07, 1, 4.371139e-08, 46, 0.972, -4.9880266)
+
+[node name="MeshInstance3D394" parent="." unique_id=507415475 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1, -1.7484555e-07, -3.821371e-15, 3.821371e-15, 4.371139e-08, -1, 1.7484555e-07, 1, 4.371139e-08, 44, 0.972, -4.9880266)
+
+[node name="MeshInstance3D395" parent="." unique_id=1378982064 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1, -1.7484555e-07, -3.821371e-15, 3.821371e-15, 4.371139e-08, -1, 1.7484555e-07, 1, 4.371139e-08, 48, 0.972, -4.9880266)
+
+[node name="MeshInstance3D398" parent="." unique_id=1425274173 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1, -1.7484555e-07, -3.821371e-15, 3.821371e-15, 4.371139e-08, -1, 1.7484555e-07, 1, 4.371139e-08, 50, 0.972, -0.9880266)
+
+[node name="MeshInstance3D384" parent="." unique_id=746476451 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-1, -3.1786506e-08, -4.371139e-08, 4.371139e-08, -5.2125306e-16, -1, 3.1786506e-08, -1, 1.9106855e-15, 42, 0.972, 1.0119734)
+
+[node name="MeshInstance3D334" parent="." unique_id=738943994 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40, 0, 6)
+
+[node name="MeshInstance3D335" parent="." unique_id=835497455 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 40, 1.9381082, 6)
+
+[node name="MeshInstance3D284" parent="." unique_id=358068912 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1, 1.9071906e-07, -3.821371e-15, -1.2157966e-14, 4.371139e-08, -1, -1.9071906e-07, 1, 4.371139e-08, 32, 0.972, 11.011973)
+
+[node name="MeshInstance3D285" parent="." unique_id=1496111693 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-1, -3.1786506e-08, -4.371139e-08, 4.371139e-08, -5.2125306e-16, -1, 3.1786506e-08, -1, 1.9106855e-15, 32, 0.972, 13.011973)
+
+[node name="MeshInstance3D286" parent="." unique_id=339024910 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32, 0, 12)
+
+[node name="MeshInstance3D287" parent="." unique_id=871042944 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 32, 1.9381082, 12)
+
+[node name="MeshInstance3D307" parent="." unique_id=1864504735 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1, 1.9071906e-07, -3.821371e-15, -1.2157966e-14, 4.371139e-08, -1, -1.9071906e-07, 1, 4.371139e-08, 32, 0.972, 19.011974)
+
+[node name="MeshInstance3D308" parent="." unique_id=2027699074 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-1, -3.1786506e-08, -4.371139e-08, 4.371139e-08, -5.2125306e-16, -1, 3.1786506e-08, -1, 1.9106855e-15, 32, 0.972, 21.011974)
+
+[node name="MeshInstance3D309" parent="." unique_id=1071308232 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32, 0, 20)
+
+[node name="MeshInstance3D310" parent="." unique_id=189555476 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 32, 1.9381082, 20)
+
+[node name="MeshInstance3D289" parent="." unique_id=1372814072 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-9.934766e-08, -1, -3.821371e-15, 4.371139e-08, -5.2125306e-16, -1, 1, -9.934766e-08, 4.371139e-08, 35, 0.972, 12.011973)
+
+[node name="MeshInstance3D290" parent="." unique_id=191802731 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34, 0, 12)
+
+[node name="MeshInstance3D291" parent="." unique_id=431621301 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 1.509958e-07, 0, -1.509958e-07, -1, 34, 1.9381082, 12)
+
+[node name="MeshInstance3D214" parent="." unique_id=1731296554 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24, 0, 12)
+
+[node name="MeshInstance3D215" parent="." unique_id=1100606839 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 24, 1.9381082, 12)
+
+[node name="MeshInstance3D196" parent="." unique_id=1539995934 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 14, 1.9381082, 12)
+
+[node name="MeshInstance3D154" parent="." unique_id=1597616881 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 14, 1.9381082, 6)
+
+[node name="MeshInstance3D155" parent="." unique_id=1279689198 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1, 0, -4.371139e-08, -4.371139e-08, 1.9106855e-15, -1, 0, 1, 1.9106855e-15, 12, 0.972, 5.0119734)
+
+[node name="MeshInstance3D156" parent="." unique_id=1862474166 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-1, 8.742278e-08, 0, 3.821371e-15, 4.371139e-08, -1, -8.742278e-08, -1, -4.371139e-08, 12, 0.972, 7.0119734)
+
+[node name="MeshInstance3D157" parent="." unique_id=84690940 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 6)
+
+[node name="MeshInstance3D158" parent="." unique_id=269309519 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 12, 1.9381082, 6)
+
+[node name="MeshInstance3D159" parent="." unique_id=808961948 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1, 0, -4.371139e-08, -4.371139e-08, 1.9106855e-15, -1, 0, 1, 1.9106855e-15, 10, 0.972, 5.0119734)
+
+[node name="MeshInstance3D160" parent="." unique_id=1786187416 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-1, 8.742278e-08, 0, 3.821371e-15, 4.371139e-08, -1, -8.742278e-08, -1, -4.371139e-08, 10, 0.972, 7.0119734)
+
+[node name="MeshInstance3D161" parent="." unique_id=1867228449 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 6)
+
+[node name="MeshInstance3D162" parent="." unique_id=2097842919 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 10, 1.9381082, 6)
+
+[node name="MeshInstance3D163" parent="." unique_id=1284245011 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1, 0, -4.371139e-08, -4.371139e-08, 1.9106855e-15, -1, 0, 1, 1.9106855e-15, 8, 0.972, 5.0119734)
+
+[node name="MeshInstance3D164" parent="." unique_id=1170174464 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-4.371139e-08, 1, 3.821371e-15, -4.371139e-08, 1.9106855e-15, -1, -1, -4.371139e-08, 4.371139e-08, 7, 0.972, 6.0119734)
+
+[node name="MeshInstance3D167" parent="." unique_id=1122091672 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-4.371139e-08, 1, 3.821371e-15, -4.371139e-08, 1.9106855e-15, -1, -1, -4.371139e-08, 4.371139e-08, 7, 0.972, 8.011973)
+
+[node name="MeshInstance3D170" parent="." unique_id=2111947128 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 3.821371e-15, 4.371139e-08, -1, 1, -4.371139e-08, 1.9106855e-15, 9, 0.972, 8.011973)
+
+[node name="MeshInstance3D165" parent="." unique_id=316928753 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 6)
+
+[node name="MeshInstance3D168" parent="." unique_id=929016316 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 8)
+
+[node name="MeshInstance3D166" parent="." unique_id=2138343201 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 8, 1.9381082, 6)
+
+[node name="MeshInstance3D169" parent="." unique_id=175964385 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 8, 1.9381082, 8)
+
+[node name="MeshInstance3D171" parent="." unique_id=271199467 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-4.371139e-08, 1, 3.821371e-15, -4.371139e-08, 1.9106855e-15, -1, -1, -4.371139e-08, 4.371139e-08, 7, 0.972, 10.011973)
+
+[node name="MeshInstance3D172" parent="." unique_id=1221552331 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-4.371139e-08, -1, -4.371139e-08, 3.821371e-15, 4.371139e-08, -1, 1, -4.371139e-08, 1.9106855e-15, 9, 0.972, 10.011973)
+
+[node name="MeshInstance3D173" parent="." unique_id=1502349102 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 10)
+
+[node name="MeshInstance3D174" parent="." unique_id=2016120587 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 8, 1.9381082, 10)
+
+[node name="MeshInstance3D175" parent="." unique_id=65762876 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-4.371139e-08, 1, 3.821371e-15, -4.371139e-08, 1.9106855e-15, -1, -1, -4.371139e-08, 4.371139e-08, 7, 0.972, 12.011973)
+
+[node name="MeshInstance3D176" parent="." unique_id=1276233314 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-1, 8.742278e-08, 4.371139e-08, -4.371139e-08, 1.9106855e-15, -1, -8.742278e-08, -1, 1.9106855e-15, 8, 0.972, 13.011973)
+
+[node name="MeshInstance3D177" parent="." unique_id=558754940 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 12)
+
+[node name="MeshInstance3D178" parent="." unique_id=1262287289 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 8, 1.9381082, 12)
+
+[node name="MeshInstance3D179" parent="." unique_id=2001317527 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1, 0, -4.371139e-08, -4.371139e-08, 1.9106855e-15, -1, 0, 1, 1.9106855e-15, 10, 0.972, 11.011973)
+
+[node name="MeshInstance3D183" parent="." unique_id=920988091 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-4.371139e-08, -1, 0, -4.371139e-08, 1.9106855e-15, -1, 1, -4.371139e-08, -4.371139e-08, 11, 0.972, 12.011973)
+
+[node name="MeshInstance3D180" parent="." unique_id=444357780 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-1, 8.742278e-08, 4.371139e-08, -4.371139e-08, 1.9106855e-15, -1, -8.742278e-08, -1, 1.9106855e-15, 10, 0.972, 13.011973)
+
+[node name="MeshInstance3D181" parent="." unique_id=684683870 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 12)
+
+[node name="MeshInstance3D182" parent="." unique_id=209078076 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 10, 1.9381082, 12)
 
 [node name="MeshInstance3D35" parent="." unique_id=2055686582 instance=ExtResource("3_66br4")]
 transform = Transform3D(0.99999994, 0, 0, 0, 1.0000001, 0, 0, 0, 0.99999994, 14, 0, 0)
 
-[node name="MeshInstance3D36" parent="." unique_id=535913842 instance=ExtResource("1_j2eoc")]
-transform = Transform3D(0.99999046, 0.0016520778, 0.0040381113, 0.0040055, 0.019293677, -0.99980575, -0.0017296383, 0.9998126, 0.01928687, 16, 0.966, -1.028)
+[node name="MeshInstance3D250" parent="." unique_id=802827037 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(0.99999046, 0.0016520778, 0.0040381113, 0.0040055, 0.019293677, -0.99980575, -0.0017296383, 0.9998126, 0.01928687, 26, 0.966, 0.972)
 
-[node name="MeshInstance3D37" parent="." unique_id=1644215927 instance=ExtResource("1_j2eoc")]
-transform = Transform3D(-1, -8.742278e-08, 3.821371e-15, 0, -4.371139e-08, -1, 8.742278e-08, -1, 4.371139e-08, 16, 0.972, 1.0119733)
+[node name="MeshInstance3D253" parent="." unique_id=1459556695 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-1, -8.742278e-08, 3.821371e-15, 0, -4.371139e-08, -1, 8.742278e-08, -1, 4.371139e-08, 26, 0.972, 3.0119734)
 
-[node name="MeshInstance3D38" parent="." unique_id=328708051 instance=ExtResource("2_7mckg")]
-transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 16, 1.9381082, 0)
+[node name="MeshInstance3D254" parent="." unique_id=762131911 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 26, 1.9381082, 2)
 
-[node name="MeshInstance3D39" parent="." unique_id=1329373446 instance=ExtResource("3_66br4")]
-transform = Transform3D(0.99999994, 0, 0, 0, 1.0000001, 0, 0, 0, 0.99999994, 16, 0, 0)
+[node name="MeshInstance3D255" parent="." unique_id=1879824913 instance=ExtResource("3_66br4")]
+transform = Transform3D(0.99999994, 0, 0, 0, 1.0000001, 0, 0, 0, 0.99999994, 26, 0, 2)
 
-[node name="MeshInstance3D40" parent="." unique_id=725249343 instance=ExtResource("1_j2eoc")]
-transform = Transform3D(0.99999046, 0.0016520778, 0.0040381113, 0.0040055, 0.019293677, -0.99980575, -0.0017296383, 0.9998126, 0.01928687, 18, 0.966, -1.028)
+[node name="MeshInstance3D256" parent="." unique_id=1229428571 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(0.99999046, 0.0016520778, 0.0040381113, 0.0040055, 0.019293677, -0.99980575, -0.0017296383, 0.9998126, 0.01928687, 28, 0.966, 0.972)
 
-[node name="MeshInstance3D41" parent="." unique_id=1352064870 instance=ExtResource("1_j2eoc")]
-transform = Transform3D(-1, -8.742278e-08, 3.821371e-15, 0, -4.371139e-08, -1, 8.742278e-08, -1, 4.371139e-08, 18, 0.972, 1.0119733)
+[node name="MeshInstance3D260" parent="." unique_id=261486688 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(0.99999046, 0.0016520778, 0.0040381113, 0.0040055, 0.019293677, -0.99980575, -0.0017296383, 0.9998126, 0.01928687, 24, 0.966, 0.972)
 
-[node name="MeshInstance3D42" parent="." unique_id=697688203 instance=ExtResource("2_7mckg")]
-transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 18, 1.9381082, 0)
+[node name="MeshInstance3D258" parent="." unique_id=487231482 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 28, 1.9381082, 2)
 
-[node name="MeshInstance3D43" parent="." unique_id=1141094472 instance=ExtResource("3_66br4")]
-transform = Transform3D(0.99999994, 0, 0, 0, 1.0000001, 0, 0, 0, 0.99999994, 18, 0, 0)
+[node name="MeshInstance3D259" parent="." unique_id=524049198 instance=ExtResource("3_66br4")]
+transform = Transform3D(0.99999994, 0, 0, 0, 1.0000001, 0, 0, 0, 0.99999994, 28, 0, 2)
 
-[node name="MeshInstance3D44" parent="." unique_id=324826751 instance=ExtResource("1_j2eoc")]
-transform = Transform3D(0.99999046, 0.0016520778, 0.0040381113, 0.0040055, 0.019293677, -0.99980575, -0.0017296383, 0.9998126, 0.01928687, 20, 0.966, -1.028)
+[node name="MeshInstance3D5" parent="." unique_id=1837808577 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, -2)
 
-[node name="MeshInstance3D45" parent="." unique_id=1751687850 instance=ExtResource("1_j2eoc")]
-transform = Transform3D(-1, -8.742278e-08, 3.821371e-15, 0, -4.371139e-08, -1, 8.742278e-08, -1, 4.371139e-08, 20, 0.972, 1.0119733)
+[node name="MeshInstance3D47" parent="." unique_id=1875838655 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1.3113416e-07, 1, 4.371139e-08, 3.821371e-15, 4.371139e-08, -1, -1, 1.3113416e-07, 1.9106855e-15, 15, 0.972, -1.9880267)
 
-[node name="MeshInstance3D46" parent="." unique_id=595111735 instance=ExtResource("2_7mckg")]
-transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 20, 1.9381082, 0)
+[node name="MeshInstance3D48" parent="." unique_id=1657613516 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 16, 1.9381082, -2)
 
-[node name="MeshInstance3D47" parent="." unique_id=335843406 instance=ExtResource("3_66br4")]
-transform = Transform3D(0.99999994, 0, 0, 0, 1.0000001, 0, 0, 0, 0.99999994, 20, 0, 0)
+[node name="MeshInstance3D13" parent="." unique_id=2080532638 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, -2)
 
-[node name="MeshInstance3D48" parent="." unique_id=879686221 instance=ExtResource("1_j2eoc")]
-transform = Transform3D(0.99999046, 0.0016520778, 0.0040381113, 0.0040055, 0.019293677, -0.99980575, -0.0017296383, 0.9998126, 0.01928687, 22, 0.966, -1.028)
+[node name="MeshInstance3D49" parent="." unique_id=804603756 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-9.934766e-08, -1, -3.821371e-15, 4.371139e-08, -5.2125306e-16, -1, 1, -9.934766e-08, 4.371139e-08, 17, 0.972, -3.9880266)
 
-[node name="MeshInstance3D49" parent="." unique_id=627496250 instance=ExtResource("1_j2eoc")]
-transform = Transform3D(-1, -8.742278e-08, 3.821371e-15, 0, -4.371139e-08, -1, 8.742278e-08, -1, 4.371139e-08, 22, 0.972, 1.0119733)
+[node name="MeshInstance3D50" parent="." unique_id=793133128 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1.3113416e-07, 1, 4.371139e-08, 3.821371e-15, 4.371139e-08, -1, -1, 1.3113416e-07, 1.9106855e-15, 15, 0.972, -3.9880266)
 
-[node name="MeshInstance3D50" parent="." unique_id=1701436117 instance=ExtResource("2_7mckg")]
-transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 22, 1.9381082, 0)
+[node name="MeshInstance3D51" parent="." unique_id=464230399 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 16, 1.9381082, -4)
 
-[node name="MeshInstance3D51" parent="." unique_id=1967709827 instance=ExtResource("3_66br4")]
-transform = Transform3D(0.99999994, 0, 0, 0, 1.0000001, 0, 0, 0, 0.99999994, 22, 0, 0)
+[node name="MeshInstance3D52" parent="." unique_id=468160213 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, -4)
 
-[node name="MeshInstance3D52" parent="." unique_id=1784627335 instance=ExtResource("1_j2eoc")]
-transform = Transform3D(0.99999046, 0.0016520778, 0.0040381113, 0.0040055, 0.019293677, -0.99980575, -0.0017296383, 0.9998126, 0.01928687, 24, 0.966, -1.028)
+[node name="MeshInstance3D53" parent="." unique_id=273192484 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-9.934766e-08, -1, -3.821371e-15, 4.371139e-08, -5.2125306e-16, -1, 1, -9.934766e-08, 4.371139e-08, 17, 0.972, -5.9880266)
 
-[node name="MeshInstance3D53" parent="." unique_id=312637959 instance=ExtResource("1_j2eoc")]
-transform = Transform3D(-1, -8.742278e-08, 3.821371e-15, 0, -4.371139e-08, -1, 8.742278e-08, -1, 4.371139e-08, 24, 0.972, 1.0119733)
+[node name="MeshInstance3D54" parent="." unique_id=1363400377 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1.3113416e-07, 1, 4.371139e-08, 3.821371e-15, 4.371139e-08, -1, -1, 1.3113416e-07, 1.9106855e-15, 15, 0.972, -5.9880266)
 
-[node name="MeshInstance3D54" parent="." unique_id=549965532 instance=ExtResource("2_7mckg")]
-transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 24, 1.9381082, 0)
+[node name="MeshInstance3D55" parent="." unique_id=344478878 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 16, 1.9381082, -6)
 
-[node name="MeshInstance3D55" parent="." unique_id=161788359 instance=ExtResource("3_66br4")]
-transform = Transform3D(0.99999994, 0, 0, 0, 1.0000001, 0, 0, 0, 0.99999994, 24, 0, 0)
+[node name="MeshInstance3D56" parent="." unique_id=1220283149 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, -6)
 
-[node name="MeshInstance3D56" parent="." unique_id=2006094402 instance=ExtResource("1_j2eoc")]
-transform = Transform3D(0.99999046, 0.0016520778, 0.0040381113, 0.0040055, 0.019293677, -0.99980575, -0.0017296383, 0.9998126, 0.01928687, 26, 0.966, -1.028)
+[node name="MeshInstance3D60" parent="." unique_id=652027572 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-9.934766e-08, -1, -3.821371e-15, 4.371139e-08, -5.2125306e-16, -1, 1, -9.934766e-08, 4.371139e-08, 17, 0.972, -9.988027)
 
-[node name="MeshInstance3D57" parent="." unique_id=367913511 instance=ExtResource("1_j2eoc")]
-transform = Transform3D(-1, -8.742278e-08, 3.821371e-15, 0, -4.371139e-08, -1, 8.742278e-08, -1, 4.371139e-08, 26, 0.972, 1.0119733)
+[node name="MeshInstance3D62" parent="." unique_id=247402061 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 16, 1.9381082, -10)
 
-[node name="MeshInstance3D58" parent="." unique_id=229204796 instance=ExtResource("2_7mckg")]
-transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 26, 1.9381082, 0)
+[node name="MeshInstance3D63" parent="." unique_id=177962962 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, -10)
 
-[node name="MeshInstance3D59" parent="." unique_id=685703566 instance=ExtResource("3_66br4")]
-transform = Transform3D(0.99999994, 0, 0, 0, 1.0000001, 0, 0, 0, 0.99999994, 26, 0, 0)
+[node name="MeshInstance3D70" parent="." unique_id=1776090969 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1.3113416e-07, 1, 4.371139e-08, 3.821371e-15, 4.371139e-08, -1, -1, 1.3113416e-07, 1.9106855e-15, 15, 0.972, -9.988027)
 
-[node name="MeshInstance3D60" parent="." unique_id=228582815 instance=ExtResource("1_j2eoc")]
-transform = Transform3D(0.99999046, 0.0016520778, 0.0040381113, 0.0040055, 0.019293677, -0.99980575, -0.0017296383, 0.9998126, 0.01928687, 28, 0.966, -1.028)
+[node name="MeshInstance3D71" parent="." unique_id=2056160119 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 16, 1.9381082, -10)
 
-[node name="MeshInstance3D61" parent="." unique_id=1673304107 instance=ExtResource("1_j2eoc")]
-transform = Transform3D(-1, -8.742278e-08, 3.821371e-15, 0, -4.371139e-08, -1, 8.742278e-08, -1, 4.371139e-08, 28, 0.972, 1.0119733)
+[node name="MeshInstance3D72" parent="." unique_id=1744444264 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, -10)
 
-[node name="MeshInstance3D62" parent="." unique_id=660370754 instance=ExtResource("2_7mckg")]
-transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 28, 1.9381082, 0)
+[node name="MeshInstance3D64" parent="." unique_id=1980869104 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(-9.934766e-08, -1, -3.821371e-15, 4.371139e-08, -5.2125306e-16, -1, 1, -9.934766e-08, 4.371139e-08, 17, 0.972, -11.988027)
 
-[node name="MeshInstance3D63" parent="." unique_id=1680018342 instance=ExtResource("3_66br4")]
-transform = Transform3D(0.99999994, 0, 0, 0, 1.0000001, 0, 0, 0, 0.99999994, 28, 0, 0)
+[node name="MeshInstance3D68" parent="." unique_id=287106538 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1, -5.563627e-08, 4.371139e-08, 4.371139e-08, -5.2125306e-16, -1, 5.563627e-08, 1, 1.9106855e-15, 16, 0.972, -12.988027)
 
-[node name="MeshInstance3D64" parent="." unique_id=1303836797 instance=ExtResource("1_j2eoc")]
-transform = Transform3D(0.99999046, 0.0016520778, 0.0040381113, 0.0040055, 0.019293677, -0.99980575, -0.0017296383, 0.9998126, 0.01928687, 30, 0.966, -1.028)
+[node name="MeshInstance3D65" parent="." unique_id=2015371999 instance=ExtResource("1_j2eoc")]
+transform = Transform3D(1.3113416e-07, 1, 4.371139e-08, 3.821371e-15, 4.371139e-08, -1, -1, 1.3113416e-07, 1.9106855e-15, 15, 0.972, -11.988027)
 
-[node name="MeshInstance3D65" parent="." unique_id=841755147 instance=ExtResource("1_j2eoc")]
-transform = Transform3D(-1, -8.742278e-08, 3.821371e-15, 0, -4.371139e-08, -1, 8.742278e-08, -1, 4.371139e-08, 30, 0.972, 1.0119733)
+[node name="MeshInstance3D66" parent="." unique_id=1855164865 instance=ExtResource("2_7mckg")]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 16, 1.9381082, -12)
 
-[node name="MeshInstance3D66" parent="." unique_id=1772257884 instance=ExtResource("2_7mckg")]
-transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 30, 1.9381082, 0)
-
-[node name="MeshInstance3D67" parent="." unique_id=186826419 instance=ExtResource("3_66br4")]
-transform = Transform3D(0.99999994, 0, 0, 0, 1.0000001, 0, 0, 0, 0.99999994, 30, 0, 0)
-
-[node name="MeshInstance3D68" parent="." unique_id=697740452 instance=ExtResource("1_j2eoc")]
-transform = Transform3D(0.99999046, 0.0016520778, 0.0040381113, 0.0040055, 0.019293677, -0.99980575, -0.0017296383, 0.9998126, 0.01928687, 32, 0.966, -1.028)
-
-[node name="MeshInstance3D69" parent="." unique_id=1487516566 instance=ExtResource("1_j2eoc")]
-transform = Transform3D(-1, -8.742278e-08, 3.821371e-15, 0, -4.371139e-08, -1, 8.742278e-08, -1, 4.371139e-08, 32, 0.972, 1.0119733)
-
-[node name="MeshInstance3D70" parent="." unique_id=289299031 instance=ExtResource("2_7mckg")]
-transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 32, 1.9381082, 0)
-
-[node name="MeshInstance3D71" parent="." unique_id=1780291818 instance=ExtResource("3_66br4")]
-transform = Transform3D(0.99999994, 0, 0, 0, 1.0000001, 0, 0, 0, 0.99999994, 32, 0, 0)
-
-[node name="MeshInstance3D72" parent="." unique_id=347142004 instance=ExtResource("1_j2eoc")]
-transform = Transform3D(0.99999046, 0.0016520778, 0.0040381113, 0.0040055, 0.019293677, -0.99980575, -0.0017296383, 0.9998126, 0.01928687, 32, 0.966, -1.028)
-
-[node name="MeshInstance3D73" parent="." unique_id=210928430 instance=ExtResource("1_j2eoc")]
-transform = Transform3D(-1, -8.742278e-08, 3.821371e-15, 0, -4.371139e-08, -1, 8.742278e-08, -1, 4.371139e-08, 32, 0.972, 1.0119733)
-
-[node name="MeshInstance3D74" parent="." unique_id=337783881 instance=ExtResource("2_7mckg")]
-transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 32, 1.9381082, 0)
-
-[node name="MeshInstance3D75" parent="." unique_id=901157213 instance=ExtResource("3_66br4")]
-transform = Transform3D(0.99999994, 0, 0, 0, 1.0000001, 0, 0, 0, 0.99999994, 32, 0, 0)
+[node name="MeshInstance3D67" parent="." unique_id=138575763 instance=ExtResource("3_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, -12)

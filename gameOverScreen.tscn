@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://chroesr2c6bbs"]
+
+[ext_resource type="Texture2D" uid="uid://clvuaae44yoiw" path="res://game0verScreen.png" id="1_iot85"]
+
+[node name="Node2D" type="Node2D" unique_id=1899184710]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1303249134]
+position = Vector2(587, 338)
+scale = Vector2(11.899999, 7.049999)
+texture = ExtResource("1_iot85")

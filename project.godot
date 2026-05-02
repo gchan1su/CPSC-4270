@@ -10,8 +10,19 @@ config_version=5
 
 [application]
 
+run/main_scene="uid://capholwcf4565"
 config/features=PackedStringArray("4.6", "Mobile")
 config/icon="res://icon.svg"
+
+[autoload]
+
+PlayerStats="*uid://6vfgft0rn1rh"
+EnemyLoad="*uid://dmdg54m26w855"
+BattleManager="*uid://7fcjvu0ptpdf"
+
+[editor]
+
+version_control/autoload_on_startup=true
 
 [input]
 

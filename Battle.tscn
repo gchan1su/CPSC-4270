@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://dcxmhelqo6i5y"]
+
+[ext_resource type="Texture2D" uid="uid://csxa5dcob4rsq" path="res://forestBattleScreen.png" id="1_u8cu3"]
+[ext_resource type="Script" uid="uid://cpu3icreukl8t" path="res://ui.gd" id="2_lul25"]
+
+[node name="Node2D" type="Node2D" unique_id=2111724592]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1160542544]
+position = Vector2(390, 220.5)
+scale = Vector2(7.8000007, 4.3900003)
+texture = ExtResource("1_u8cu3")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=191665608]
+script = ExtResource("2_lul25")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer" unique_id=2050529724]
+offset_left = 1.0
+offset_top = 235.0
+offset_right = 225.0
+offset_bottom = 438.0
+
+[node name="PlayerHP" type="Label" parent="CanvasLayer/VBoxContainer" unique_id=316845441]
+layout_mode = 2
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="CanvasLayer" unique_id=21620244]
+offset_left = 559.0
+offset_top = 235.0
+offset_right = 783.0
+offset_bottom = 438.0
+
+[node name="EnemyHP" type="Label" parent="CanvasLayer/VBoxContainer2" unique_id=687217147]
+layout_mode = 2
+
+[node name="VBoxContainer3" type="VBoxContainer" parent="CanvasLayer" unique_id=862237952]
+offset_left = 224.0
+offset_top = 236.0
+offset_right = 553.0
+offset_bottom = 439.0
+
+[node name="BattleLog" type="Label" parent="CanvasLayer/VBoxContainer3" unique_id=390870489]
+layout_mode = 2
+
+[node name="AttackButton" type="Button" parent="CanvasLayer" unique_id=572083462]
+offset_left = 250.0
+offset_top = 377.0
+offset_right = 324.0
+offset_bottom = 420.0
+text = "Attack"
+
+[node name="DefendButton" type="Button" parent="CanvasLayer" unique_id=849555341]
+offset_left = 348.0
+offset_top = 377.0
+offset_right = 422.0
+offset_bottom = 420.0
+text = "Defend"
+
+[node name="EscapeButton" type="Button" parent="CanvasLayer" unique_id=1166294176]
+offset_left = 445.0
+offset_top = 377.0
+offset_right = 519.0
+offset_bottom = 420.0
+text = "Escape"

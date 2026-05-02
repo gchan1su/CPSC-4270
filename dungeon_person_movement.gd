@@ -17,7 +17,7 @@ var target_yaw := 0.0 #current angle
 func _ready():
 	global_position = Vector3(0, 1, 0) #make sure the starting position is at this location
 	target_position = global_position #initialization 
-	current_yaw = 0.0 #
+	current_yaw = 0.0 #？
 	target_yaw = 0.0 #
 #runs every frame
 func _process(delta):
@@ -34,20 +34,22 @@ func _process(delta):
 			is_moving = false #unlocks input
 		return #this return skips the input section while animating, therefore not allowing any movement commands mid animation
 	#mapping movement commands to directions and rotations
-	if Input.is_action_just_pressed("move_forward"):
+	if Input.is_action_pressed("move_forward"):
 		start_move(-transform.basis.z * TILE_SIZE)
 
-	if Input.is_action_just_pressed("move_backward"):
+	if Input.is_action_pressed("move_backward"):
 		start_move(transform.basis.z * TILE_SIZE)
 
-	if Input.is_action_just_pressed("turn_left"):
+	if Input.is_action_pressed("turn_left"):
 		target_yaw += TURN_ANGLE
 		is_moving = true
 
-	if Input.is_action_just_pressed("turn_right"):
+	if Input.is_action_pressed("turn_right"):
 		target_yaw -= TURN_ANGLE
 		is_moving = true
 #get destination through current position added with direction vector then starts anim
 func start_move(offset: Vector3):
+	#if test_move(transform, offset): #collision interaction. if it hits another collision
+			#return
 	target_position = global_position + offset
 	is_moving = true
