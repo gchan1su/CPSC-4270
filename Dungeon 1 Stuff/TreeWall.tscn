@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b7nohogtsp8dn"]
 
-[ext_resource type="Texture2D" uid="uid://bjslxvuw6wvky" path="res://Wall1.png" id="1_cxl8y"]
+[ext_resource type="Texture2D" uid="uid://bjslxvuw6wvky" path="res://Dungeon 1 Stuff/Wall1.png" id="1_cxl8y"]
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_nxuc7"]
 

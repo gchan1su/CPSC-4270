@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://chroesr2c6bbs"]
 
-[ext_resource type="Texture2D" uid="uid://clvuaae44yoiw" path="res://game0verScreen.png" id="1_iot85"]
+[ext_resource type="Texture2D" uid="uid://clvuaae44yoiw" path="res://Dungeon 1 Stuff/game0verScreen.png" id="1_iot85"]
 
 [node name="Node2D" type="Node2D" unique_id=1899184710]
 

@@ -9,3 +9,5 @@ var defense := 5
 var speed := 5
 var experience := 0
 var experienceToLevelUp = 20
+var coordinatesInDungeon := Vector3(0, 1, 0)
+var inWhatScene := "res://Scene.tscn"

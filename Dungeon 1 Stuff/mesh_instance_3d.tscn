@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://mac2kvspkh43"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6xxru"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_yvhtj"]
+
+[node name="MeshInstance3D" type="MeshInstance3D" unique_id=1536082800]
+material_override = SubResource("StandardMaterial3D_6xxru")
+mesh = SubResource("SphereMesh_yvhtj")

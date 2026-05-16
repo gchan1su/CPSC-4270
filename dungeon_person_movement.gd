@@ -15,9 +15,9 @@ var current_yaw := 0.0 #angle to be reached
 var target_yaw := 0.0 #current angle
 
 func _ready():
-	global_position = Vector3(0, 1, 0) #make sure the starting position is at this location
+	global_position = PlayerStats.coordinatesInDungeon #make sure the starting position is at this location
 	target_position = global_position #initialization 
-	current_yaw = 0.0 #？
+	current_yaw = 0.0 #
 	target_yaw = 0.0 #
 #runs every frame
 func _process(delta):

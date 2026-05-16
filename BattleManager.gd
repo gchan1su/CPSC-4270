@@ -2,8 +2,8 @@ extends Node
 var ui
 var enemy: Node
 var player: Node
-enum BattleState {PLAYER_TURN, ENEMY_TURN, BATTLE_OVER}
-var current_state = BattleState.PLAYER_TURN
+enum BattleState {PLAYER_TURN, ENEMY_TURN, BATTLE_OVER} #list of states for battle
+var current_state = BattleState.PLAYER_TURN #default turn is player
 
 func start_battle():
 	determine_turn_order()
@@ -16,7 +16,7 @@ func determine_turn_order():
 		enemy_turn()
 	else:
 		current_state = BattleState.PLAYER_TURN
-
+#Buttons' fx for battle options. 
 func on_attack_pressed():
 	if current_state != BattleState.PLAYER_TURN:
 		return
@@ -48,7 +48,7 @@ func escape():
 	var speedBonus = PlayerStats.speed - EnemyLoad.speed
 	chanceNumber = chanceNumber + speedBonus
 	if chanceNumber > 9:
-		get_tree().change_scene_to_file("res://Scene.tscn")
+		get_tree().change_scene_to_file(PlayerStats.inWhatScene)
 	else:
 		print("Failed to run away!")
 	
@@ -71,9 +71,11 @@ func enemy_attack():
 
 func check_battle_over():
 	if EnemyLoad.current_hp <= 0:
+		PlayerStats.current_hp = PlayerStats.max_hp #TEMPORARY MEASURE REMOVE LATER
 		PlayerStats.experience = int(PlayerStats.experience) +  int(EnemyLoad.givenExperience)
 		current_state = BattleState.BATTLE_OVER
-		get_tree().change_scene_to_file("res://Scene.tscn")
+		get_tree().change_scene_to_file(PlayerStats.inWhatScene)
+		
 	elif PlayerStats.current_hp <= 0:
 		current_state = BattleState.BATTLE_OVER
 		get_tree().change_scene_to_file("res://gameOverScreen.tscn")

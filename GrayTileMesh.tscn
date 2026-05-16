@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://u8042i7sxswl"]
+
+[ext_resource type="Texture2D" uid="uid://b7d0otjd8fn1a" path="res://cave 2 brown.png" id="1_o48xu"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_0el5g"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tdiku"]
+albedo_texture = ExtResource("1_o48xu")
+
+[node name="MeshInstance3D" type="MeshInstance3D" unique_id=2048570600]
+mesh = SubResource("PlaneMesh_0el5g")
+surface_material_override/0 = SubResource("StandardMaterial3D_tdiku")

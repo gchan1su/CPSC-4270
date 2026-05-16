@@ -13,5 +13,6 @@ func _process(delta: float) -> void:
 func _on_body_entered(body: Node3D) -> void:
 	var chanceNumber = randf_range(1.0,10.0)
 	if body.name == "CharacterBody3D" && chanceNumber < 1.6:
+		PlayerStats.coordinatesInDungeon = global_position + Vector3(0,1,0)
 		EnemyLoad.load_enemy("Wolf", 10, 7, 2, 5, 30)	
 		get_tree().call_deferred("change_scene_to_file", "res://Battle.tscn")	

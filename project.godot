@@ -12,7 +12,7 @@ config_version=5
 
 run/main_scene="uid://capholwcf4565"
 config/features=PackedStringArray("4.6", "Mobile")
-config/icon="res://icon.svg"
+config/icon="res://Dungeon 1 Stuff/icon.svg"
 
 [autoload]
 
@@ -54,4 +54,3 @@ turn_right={
 [rendering]
 
 rendering_device/driver.windows="d3d12"
-renderer/rendering_method="mobile"

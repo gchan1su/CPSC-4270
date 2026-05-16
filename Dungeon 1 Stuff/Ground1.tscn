@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://b4u1o01cw3qlt"]
+
+[ext_resource type="Texture2D" uid="uid://c1xdiw8gnhgnt" path="res://Dungeon 1 Stuff/dirtFloor.png" id="1_7m6yv"]
+[ext_resource type="Script" uid="uid://0ee0pvy7jqip" path="res://RandomEncounter.gd" id="2_oedl7"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_663vk"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_0el5g"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tdiku"]
+albedo_texture = ExtResource("1_7m6yv")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tuj3c"]
+
+[node name="Node3D" type="Node3D" unique_id=156365294]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1521349239]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1922255010]
+shape = SubResource("BoxShape3D_663vk")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="StaticBody3D" unique_id=394812110]
+mesh = SubResource("PlaneMesh_0el5g")
+surface_material_override/0 = SubResource("StandardMaterial3D_tdiku")
+
+[node name="Area3D" type="Area3D" parent="." unique_id=182170970]
+script = ExtResource("2_oedl7")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=359554030]
+shape = SubResource("BoxShape3D_tuj3c")
+
+[connection signal="body_entered" from="Area3D" to="Area3D" method="_on_body_entered"]

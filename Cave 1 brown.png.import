@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bjslxvuw6wvky"
-path.s3tc="res://.godot/imported/Wall1.png-b9845a0e4d9817bc7c0b793b9bc5a535.s3tc.ctex"
+uid="uid://b1syh6oyvriog"
+path.s3tc="res://.godot/imported/Cave 1 brown.png-d1e11e82d2e3acd2a5d7c385c8ec49b3.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://Wall1.png"
-dest_files=["res://.godot/imported/Wall1.png-b9845a0e4d9817bc7c0b793b9bc5a535.s3tc.ctex"]
+source_file="res://Cave 1 brown.png"
+dest_files=["res://.godot/imported/Cave 1 brown.png-d1e11e82d2e3acd2a5d7c385c8ec49b3.s3tc.ctex"]
 
 [params]
 

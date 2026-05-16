@@ -1,9 +1,10 @@
 [gd_scene format=3 uid="uid://capholwcf4565"]
 
-[ext_resource type="PackedScene" uid="uid://b7nohogtsp8dn" path="res://TreeWall.tscn" id="1_j2eoc"]
-[ext_resource type="PackedScene" uid="uid://b34ipx8gck3bx" path="res://Sky1.tscn" id="2_7mckg"]
+[ext_resource type="PackedScene" uid="uid://b7nohogtsp8dn" path="res://Dungeon 1 Stuff/TreeWall.tscn" id="1_j2eoc"]
+[ext_resource type="PackedScene" uid="uid://b34ipx8gck3bx" path="res://Dungeon 1 Stuff/Sky1.tscn" id="2_7mckg"]
 [ext_resource type="PackedScene" uid="uid://c52st5qtd2sq0" path="res://DungeonPerson.tscn" id="2_66br4"]
-[ext_resource type="PackedScene" uid="uid://b4u1o01cw3qlt" path="res://Ground1.tscn" id="3_66br4"]
+[ext_resource type="PackedScene" uid="uid://b4u1o01cw3qlt" path="res://Dungeon 1 Stuff/Ground1.tscn" id="3_66br4"]
+[ext_resource type="PackedScene" uid="uid://bkglphowyb7rs" path="res://HealingCircleQuestionMark.tscn" id="5_66br4"]
 
 [node name="Node3D" type="Node3D" unique_id=1380582455]
 
@@ -20,6 +21,7 @@ transform = Transform3D(0.99999845, 0.0017453285, -8.938805e-09, -8.864113e-09, 
 transform = Transform3D(-1, -8.742278e-08, 3.821371e-15, 0, -4.371139e-08, -1, 8.742278e-08, -1, 4.371139e-08, 0, 0.972, 1.0119733)
 
 [node name="CharacterBody3D" parent="." unique_id=352271573 instance=ExtResource("2_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 
 [node name="MeshInstance3D6" parent="." unique_id=780364831 instance=ExtResource("1_j2eoc")]
 transform = Transform3D(0.99999845, 0.0017453285, -8.938805e-09, -8.864113e-09, -4.2803194e-08, -0.99999994, -0.0017453282, 0.9999986, -4.278765e-08, 2, 0.966, -1.028)
@@ -1190,3 +1192,6 @@ transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 16, 
 
 [node name="MeshInstance3D67" parent="." unique_id=138575763 instance=ExtResource("3_66br4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, -12)
+
+[node name="MeshInstance3D14" parent="." unique_id=1536082800 instance=ExtResource("5_66br4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32, 1, 20)
