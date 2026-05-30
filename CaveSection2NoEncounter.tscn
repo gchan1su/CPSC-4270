@@ -3,12 +3,12 @@
 [ext_resource type="PackedScene" uid="uid://u8042i7sxswl" path="res://GrayTileMesh.tscn" id="1_3ecgc"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_663vk"]
+size = Vector3(1.5, 1.5, 1.5)
 
-[node name="Node3D" type="Node3D" unique_id=156365294]
+[node name="StaticBody3D" type="StaticBody3D" unique_id=1521349239]
 
-[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1521349239]
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1922255010]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1922255010]
+transform = Transform3D(1.981, 0, 0, 0, 0.181, 0, 0, 0, 1.981, 0, 0, 0)
 shape = SubResource("BoxShape3D_663vk")
 
-[node name="MeshInstance3D" parent="StaticBody3D" unique_id=2048570600 instance=ExtResource("1_3ecgc")]
+[node name="MeshInstance3D" parent="." unique_id=2048570600 instance=ExtResource("1_3ecgc")]

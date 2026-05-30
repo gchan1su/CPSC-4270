@@ -2,20 +2,22 @@
 
 [ext_resource type="Texture2D" uid="uid://bjslxvuw6wvky" path="res://Dungeon 1 Stuff/Wall1.png" id="1_cxl8y"]
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_hp44q"]
+size = Vector3(1.5, 1.5, 1.5)
+
 [sub_resource type="PlaneMesh" id="PlaneMesh_nxuc7"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0qy7f"]
 albedo_texture = ExtResource("1_cxl8y")
 
-[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_cxl8y"]
+[node name="StaticBody3D" type="StaticBody3D" unique_id=1501654449]
+transform = Transform3D(1, 0, 0, 0, 1, 1.7484555e-07, 0, -1.7484555e-07, 1, 0, 0, 0)
 
-[node name="MeshInstance3D2" type="MeshInstance3D" unique_id=1609454536]
-transform = Transform3D(0.99999845, 0.0017453285, -8.938805e-09, -8.864113e-09, -4.2803194e-08, -0.99999994, -0.0017453282, 0.9999986, -4.278765e-08, 0, 0, 0)
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=302366900]
+transform = Transform3D(1.9809216, -2.5145683e-10, 1.1171081e-08, 2.7673155e-09, 0.17999983, 0, -1.0644077e-08, 0, 2.0790002, 1.3829496e-09, 0.010000944, 1.7484625e-07)
+shape = SubResource("BoxShape3D_hp44q")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="." unique_id=1609454536]
+transform = Transform3D(0.99999994, 0, 0, 0, 1.0000001, 0, 0, 0, 1, 0, 0, 0)
 mesh = SubResource("PlaneMesh_nxuc7")
 surface_material_override/0 = SubResource("StandardMaterial3D_0qy7f")
-
-[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1501654449]
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=302366900]
-transform = Transform3D(0.1, -1.3969839e-10, 5.3732946e-10, 1.3969839e-10, 0.1, -7.506406e-19, -5.3732946e-10, 1.5012812e-18, 0.1, -6.292491e-14, 3.637296e-11, 7.016524e-13)
-shape = SubResource("WorldBoundaryShape3D_cxl8y")

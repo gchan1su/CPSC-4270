@@ -27,6 +27,7 @@ surface_material_override/0 = SubResource("StandardMaterial3D_tdiku")
 script = ExtResource("2_fkh3o")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=359554030]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0, 0, 0)
 shape = SubResource("BoxShape3D_tuj3c")
 
 [connection signal="body_entered" from="Area3D" to="Area3D" method="_on_body_entered"]

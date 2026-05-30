@@ -1,3 +1,4 @@
+class_name DungeonPerson
 extends CharacterBody3D
 
 #used AI to fix Euler Angle gimbal lock/accumulation issue -> yaw implementation
@@ -17,8 +18,10 @@ var target_yaw := 0.0 #current angle
 func _ready():
 	global_position = PlayerStats.coordinatesInDungeon #make sure the starting position is at this location
 	target_position = global_position #initialization 
-	current_yaw = 0.0 #
-	target_yaw = 0.0 #
+	current_yaw = PlayerStats.directionPlayerIsFacing
+	target_yaw = current_yaw
+	rotation_degrees = Vector3(0, current_yaw, 0)
+
 #runs every frame
 func _process(delta):
 	if is_moving:
@@ -49,7 +52,7 @@ func _process(delta):
 		is_moving = true
 #get destination through current position added with direction vector then starts anim
 func start_move(offset: Vector3):
-	#if test_move(transform, offset): #collision interaction. if it hits another collision
-			#return
+	if test_move(transform, offset): #collision interaction. if it hits another collision
+			return
 	target_position = global_position + offset
 	is_moving = true

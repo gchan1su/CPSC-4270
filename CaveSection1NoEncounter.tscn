@@ -2,20 +2,20 @@
 
 [ext_resource type="Texture2D" uid="uid://b1syh6oyvriog" path="res://Cave 1 brown.png" id="1_puwex"]
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_663vk"]
+[sub_resource type="BoxShape3D" id="BoxShape3D_ifeg4"]
+size = Vector3(1.5, 1.5, 1.5)
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_0el5g"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tdiku"]
 albedo_texture = ExtResource("1_puwex")
 
-[node name="Node3D" type="Node3D" unique_id=156365294]
+[node name="StaticBody3D" type="StaticBody3D" unique_id=1521349239]
 
-[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1521349239]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1922255010]
+transform = Transform3D(1.981, 0, 0, 0, 0.181, 0, 0, 0, 1.981, 0, 0, 0)
+shape = SubResource("BoxShape3D_ifeg4")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1922255010]
-shape = SubResource("BoxShape3D_663vk")
-
-[node name="MeshInstance3D" type="MeshInstance3D" parent="StaticBody3D" unique_id=394812110]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=394812110]
 mesh = SubResource("PlaneMesh_0el5g")
 surface_material_override/0 = SubResource("StandardMaterial3D_tdiku")

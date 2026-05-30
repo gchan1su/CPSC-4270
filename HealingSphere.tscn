@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://cbpg1efhex3rg"]
+
+[ext_resource type="Script" uid="uid://qptqeaf8e3ku" path="res://HealingSphereScript.gd" id="1_8crf5"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_36p1b"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_smvv4"]
+albedo_color = Color(0, 0.98717886, 0.9422011, 1)
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_86kf1"]
+
+[node name="Area3D" type="Area3D" unique_id=2016953933]
+script = ExtResource("1_8crf5")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1455404979]
+mesh = SubResource("SphereMesh_36p1b")
+surface_material_override/0 = SubResource("StandardMaterial3D_smvv4")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=738717338]
+shape = SubResource("SphereShape3D_86kf1")

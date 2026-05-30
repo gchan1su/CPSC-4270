@@ -10,6 +10,8 @@
 [ext_resource type="PackedScene" uid="uid://b4u1o01cw3qlt" path="res://Dungeon 1 Stuff/Ground1.tscn" id="7_328ww"]
 [ext_resource type="PackedScene" uid="uid://b7nohogtsp8dn" path="res://Dungeon 1 Stuff/TreeWall.tscn" id="8_f0nrq"]
 [ext_resource type="PackedScene" uid="uid://c52st5qtd2sq0" path="res://DungeonPerson.tscn" id="10_pf8bh"]
+[ext_resource type="PackedScene" uid="uid://cbpg1efhex3rg" path="res://HealingSphere.tscn" id="11_3tkyn"]
+[ext_resource type="PackedScene" uid="uid://6s5k5w1e18nl" path="res://BossTile2.tscn" id="12_nvxav"]
 
 [node name="Node3D" type="Node3D" unique_id=596315740]
 script = ExtResource("1_pf8bh")
@@ -3229,9 +3231,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 10)
 [node name="Node3D91" parent="." unique_id=1986649975 instance=ExtResource("3_52u70")]
 transform = Transform3D(-1, 8.742278e-08, 0, -8.742278e-08, -1, 0, 0, 0, 1, 10, 2, 8)
 
-[node name="Node3D98" parent="." unique_id=1384045512 instance=ExtResource("3_52u70")]
-transform = Transform3D(-1, 8.742278e-08, 0, -8.742278e-08, -1, 0, 0, 0, 1, 8, 2, 8)
-
 [node name="Node3D94" parent="." unique_id=443468100 instance=ExtResource("3_52u70")]
 transform = Transform3D(-1, 8.742278e-08, 0, -8.742278e-08, -1, 0, 0, 0, 1, 10, 2, 10)
 
@@ -4047,9 +4046,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 36)
 
 [node name="Node3D107" parent="." unique_id=240039534 instance=ExtResource("4_csx34")]
 transform = Transform3D(-1, -8.742278e-08, -3.821371e-15, -8.742278e-08, 1, 0, 3.8213714e-15, 0, -1, 10, 0, 34)
-
-[node name="Node3D108" parent="." unique_id=1329541768 instance=ExtResource("4_csx34")]
-transform = Transform3D(-1, -8.742278e-08, -3.821371e-15, -8.742278e-08, 1, 0, 3.8213714e-15, 0, -1, 10, 0, 32)
 
 [node name="Node3D109" parent="." unique_id=450195403 instance=ExtResource("4_csx34")]
 transform = Transform3D(-1, -8.742278e-08, -3.821371e-15, 8.742278e-08, -1, -8.742278e-08, 3.8213714e-15, -8.742278e-08, 1, 10, 2, 36)
@@ -5025,3 +5021,18 @@ transform = Transform3D(0.0017454592, -0.99999857, 4.2787647e-08, -8.864113e-09,
 
 [node name="CharacterBody3D" parent="." unique_id=352271573 instance=ExtResource("10_pf8bh")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 1)
+
+[node name="Area3D" parent="." unique_id=2016953933 instance=ExtResource("11_3tkyn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 1, 4)
+
+[node name="SpotLight3D" type="SpotLight3D" parent="Area3D" unique_id=40967449]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 1, 0)
+
+[node name="Node3D98" parent="." unique_id=1384045512 instance=ExtResource("3_52u70")]
+transform = Transform3D(-1, 8.742278e-08, 0, -8.742278e-08, -1, 0, 0, 0, 1, 8, 2, 8)
+
+[node name="SpotLight3D2" type="SpotLight3D" parent="." unique_id=1959700810]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 10, 2, 32)
+
+[node name="Node3D108" parent="." unique_id=1497843279 instance=ExtResource("12_nvxav")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 32)

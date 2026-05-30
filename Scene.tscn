@@ -4,7 +4,9 @@
 [ext_resource type="PackedScene" uid="uid://b34ipx8gck3bx" path="res://Dungeon 1 Stuff/Sky1.tscn" id="2_7mckg"]
 [ext_resource type="PackedScene" uid="uid://c52st5qtd2sq0" path="res://DungeonPerson.tscn" id="2_66br4"]
 [ext_resource type="PackedScene" uid="uid://b4u1o01cw3qlt" path="res://Dungeon 1 Stuff/Ground1.tscn" id="3_66br4"]
-[ext_resource type="PackedScene" uid="uid://bkglphowyb7rs" path="res://HealingCircleQuestionMark.tscn" id="5_66br4"]
+[ext_resource type="PackedScene" uid="uid://cbpg1efhex3rg" path="res://HealingSphere.tscn" id="6_dob7g"]
+[ext_resource type="PackedScene" uid="uid://p8fms4s430d0" path="res://Dungeon 1 Stuff/TransitionTileFirstToSecond.tscn" id="6_eort7"]
+[ext_resource type="PackedScene" uid="uid://ceqnvihahmiau" path="res://Dungeon 1 Stuff/BossTile.tscn" id="7_dob7g"]
 
 [node name="Node3D" type="Node3D" unique_id=1380582455]
 
@@ -15,7 +17,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 0)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, 2)
 
 [node name="MeshInstance3D2" parent="." unique_id=1609454536 instance=ExtResource("1_j2eoc")]
-transform = Transform3D(0.99999845, 0.0017453285, -8.938805e-09, -8.864113e-09, -4.2803194e-08, -0.99999994, -0.0017453282, 0.9999986, -4.278765e-08, 0, 0.966, -1.028)
+transform = Transform3D(0.9999984, 0.0017453284, -8.938804e-09, -8.747698e-09, -4.280299e-08, -0.9999999, -0.0017453281, 0.99999857, -4.278765e-08, 0, 0.966, -1.028)
 
 [node name="MeshInstance3D3" parent="." unique_id=684624151 instance=ExtResource("1_j2eoc")]
 transform = Transform3D(-1, -8.742278e-08, 3.821371e-15, 0, -4.371139e-08, -1, 8.742278e-08, -1, 4.371139e-08, 0, 0.972, 1.0119733)
@@ -347,14 +349,8 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40, 0, 0)
 [node name="MeshInstance3D344" parent="." unique_id=105746607 instance=ExtResource("2_7mckg")]
 transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 42, 1.9381082, 0)
 
-[node name="MeshInstance3D345" parent="." unique_id=987900103 instance=ExtResource("3_66br4")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42, 0, 0)
-
 [node name="MeshInstance3D346" parent="." unique_id=1974091568 instance=ExtResource("2_7mckg")]
 transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 42, 1.9381082, 0)
-
-[node name="MeshInstance3D347" parent="." unique_id=905516190 instance=ExtResource("3_66br4")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42, 0, 0)
 
 [node name="MeshInstance3D348" parent="." unique_id=1063538086 instance=ExtResource("2_7mckg")]
 transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 44, 1.9381082, 0)
@@ -436,9 +432,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 48, 0, 0)
 
 [node name="MeshInstance3D399" parent="." unique_id=1762214244 instance=ExtResource("2_7mckg")]
 transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 50, 1.9381082, 0)
-
-[node name="MeshInstance3D400" parent="." unique_id=1166327000 instance=ExtResource("3_66br4")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50, 0, 0)
 
 [node name="MeshInstance3D374" parent="." unique_id=723799989 instance=ExtResource("2_7mckg")]
 transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 48, 1.9381082, 2)
@@ -1193,5 +1186,23 @@ transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 16, 
 [node name="MeshInstance3D67" parent="." unique_id=138575763 instance=ExtResource("3_66br4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16, 0, -12)
 
-[node name="MeshInstance3D14" parent="." unique_id=1536082800 instance=ExtResource("5_66br4")]
+[node name="Node3D" parent="." unique_id=156365294 instance=ExtResource("6_eort7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50, 0, 0)
+
+[node name="SpotLight3D" type="SpotLight3D" parent="." unique_id=390908677]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 50, 2, 0)
+light_energy = 4.025
+
+[node name="SpotLight3D3" type="SpotLight3D" parent="." unique_id=1660424464]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 42, 2, 0)
+light_energy = 4.025
+
+[node name="SpotLight3D2" type="SpotLight3D" parent="." unique_id=2084225283]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 32, 2, 20)
+light_energy = 4.025
+
+[node name="Area3D" parent="." unique_id=2016953933 instance=ExtResource("6_dob7g")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32, 1, 20)
+
+[node name="Node3D2" parent="." unique_id=1913079373 instance=ExtResource("7_dob7g")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42, 0, 0)

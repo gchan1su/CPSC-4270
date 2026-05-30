@@ -20,7 +20,10 @@ func update_ui():
 	player_hp_label.text = "HP: " + str(PlayerStats.current_hp) + "/" + str(PlayerStats.max_hp)
 	enemy_hp_label.text = EnemyLoad.enemy_name + " HP: " + str(EnemyLoad.current_hp)
 
-
-
 func show_message(msg: String):
 	battle_log.text = msg
+
+func set_buttons_visible(visible: bool):
+	$AttackButton.visible = visible
+	$DefendButton.visible = visible
+	$EscapeButton.visible = visible

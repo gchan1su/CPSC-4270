@@ -10,3 +10,5 @@
 material_override = SubResource("StandardMaterial3D_6xxru")
 mesh = SubResource("SphereMesh_yvhtj")
 script = ExtResource("1_gaxg2")
+
+[node name="Node3D" type="Node3D" parent="." unique_id=1182249661]

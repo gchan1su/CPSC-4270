@@ -8,6 +8,7 @@ var attack := 0
 var defense := 0
 var speed := 0
 var givenExperience := 0
+var isBossAvoidRepeatEncounter := false
 
 func load_enemy(name, hp, atk, def, spd, exp):
 	enemy_name = name
